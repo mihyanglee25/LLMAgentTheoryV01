@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>퀴즈 · 학습 정리 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session05 · LLM의 한계를 보완하는 RAG</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a class="active" aria-current="page" href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 05 · REVIEW</div>
+<h1>퀴즈 · 학습 정리</h1>
+<p class="lead">Session05_LLM의 한계를 보완하는 RAG · 원본 교안 Slide 144–149</p>
+<section class="slide-block" id="slide-144"><div class="slide-no">SLIDE 144</div><div class="slide" style="background-image:url(../Img/img_703.png)"><img class="i" src="../Img/img_704.png" style="--x:0;--y:280.56;--w:960;--h:259.44" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:2.21">Q1</p><p class="t" style="--x:115.44;--y:106.94;--f:27.96;color:#ffffff;font-weight:600;--ls:0.67">파인튜닝은 새로운 정보나 상황에 적응하기 쉬워 유연성이 높으며, </p><p class="t" style="--x:138.72;--y:140.52;--f:27.98;color:#ffffff;font-weight:600;--ls:0.77">데이터나 요구사항이 바뀔 때 지속적인 유지보수 부담이 적다.</p><p class="t" style="--x:73.25;--y:402.67;--f:20.04;color:#000000;--ls:1.59">정답:</p><p class="t" style="--x:73.25;--y:434.18;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:400.39;--f:20.04;color:#000000">X</p><p class="t" style="--x:122.93;--y:431.86;--f:20.06;color:#000000;--ls:1.52">파인튜닝은 새로운 정보나 상황에 적응하기 어려워 유연성이 제한되며, 데이터나 요구사항이</p><p class="t" style="--x:122.93;--y:455.9;--f:20.04;color:#000000;--ls:1.5">바뀔 때마다 모델을 다시 조정해야 하므로 꾸준한 관리(지속적 유지보수)가 필요하다.</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M960.06 180.66L1282.74 180.66L1282.74 291.06L960.06 291.06Z" fill="none" stroke="#0c445e" stroke-width="1.5"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-145"><div class="slide-no">SLIDE 145</div><div class="slide" style="background-image:url(../Img/img_703.png)"><img class="i" src="../Img/img_704.png" style="--x:0;--y:280.56;--w:960;--h:259.44" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:0.14">Q2</p><p class="t" style="--x:251.38;--y:106.94;--f:27.96;color:#ffffff;font-weight:600;--ls:0.83">임베딩은 텍스트와 같은 비정형 데이터를</p><p class="t" style="--x:188.95;--y:140.52;--f:27.98;color:#ffffff;font-weight:600;--ls:0.75">모델이 이해할 수 있는 벡터 형태로 변환하는 것이다.</p><p class="t" style="--x:73.25;--y:402.67;--f:20.04;color:#000000;--ls:1.59">정답:</p><p class="t" style="--x:73.25;--y:434.18;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:400.39;--f:20.04;color:#000000">O</p><p class="t" style="--x:122.93;--y:431.86;--f:20.06;color:#000000;--ls:1.52">임베딩은 비정형 데이터(텍스트)를 정형 데이터인 벡터로 변환하는 기술이며, 벡터</p><p class="t" style="--x:122.93;--y:455.9;--f:20.04;color:#000000;--ls:1.38">데이터베이스(Vector DB)는 벡터 데이터를 저장하고 유사도 기반 알고리즘을 사용하여 유사한</p><p class="t" style="--x:122.93;--y:479.9;--f:20.04;color:#000000;--ls:1.32">일치 결과를 반환하는 역할을 한다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-146"><div class="slide-no">SLIDE 146</div><div class="slide" style="background-image:url(../Img/img_703.png)"><img class="i" src="../Img/img_704.png" style="--x:0;--y:280.56;--w:960;--h:259.44" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:-0.29">Q3</p><p class="t" style="--x:140.23;--y:106.94;--f:27.96;color:#ffffff;font-weight:600;--ls:0.66">RAG는 파인튜닝 없이 외부 데이터를 반영하여 시간과 비용이</p><p class="t" style="--x:96.91;--y:140.52;--f:27.98;color:#ffffff;font-weight:600;--ls:0.58">절약되며, 답변 생성 시 할루시네이션 가능성을 줄여 신뢰도를 높인다.</p><p class="t" style="--x:73.25;--y:402.67;--f:20.04;color:#000000;--ls:1.59">정답:</p><p class="t" style="--x:73.25;--y:434.18;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:400.39;--f:20.04;color:#000000">O</p><p class="t" style="--x:122.93;--y:431.86;--f:20.06;color:#000000;--ls:1.32">RAG는 파인튜닝에 비해 시간과 비용이 적게 드는 효율성을 가지며, 외부 지식 소스와 연계하여</p><p class="t" style="--x:122.93;--y:455.9;--f:20.04;color:#000000;--ls:1.24">기본 LLM보다 신뢰할 수 있는 내용을 생성하고 할루시네이션 가능성을 줄인다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-147"><div class="slide-no">SLIDE 147</div><div class="slide" style="background-image:url(../Img/img_721.jpg)"><img class="i" src="../Img/img_722.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600;--ls:-0.31">LLM 한계 극복 방식</p><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:1.13">파인튜닝: 기존 LLM에 특정 도메인 데이터를 추가 학습하여 모델을 최적화</p><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:1.04">장점: 적은 데이터와 시간으로 효율적 학습 및 자원 절약</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:255.11;--f:15.96;color:#000000;--ls:1.2">단점: 고비용/시간 소요와 지속적인 유지보수가 필요하며 유연성이 부족</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 264L253.8 264L253.8 270.72L247.08 270.72Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:322.08;--w:22.44;--h:14.16" alt=""><p class="t" style="--x:242.66;--y:317.01;--f:18;color:#000000;--ls:1.17">RAG: 외부 지식 소스와 연계하여 정확하고 신뢰할 수 있는 답변을 생성하는 방법</p><p class="t" style="--x:260.35;--y:342.26;--f:15.96;color:#000000;--ls:1.22">파인튜닝 없이 외부 데이터를 반영하여 시간과 비용 절약</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 351.12L253.8 351.12L253.8 357.84L247.08 357.84Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:367.19;--f:15.96;color:#000000;--ls:1.28">할루시네이션을 줄이고 답변 근거를 제시하여</p><p class="t" style="--x:260.35;--y:390.23;--f:15.96;color:#000000;--ls:1.09">신뢰도 향상 및 실시간으로 최신 정보 반영 용이</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 376.08L253.8 376.08L253.8 382.8L247.08 382.8Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-148"><div class="slide-no">SLIDE 148</div><div class="slide" style="background-image:url(../Img/img_721.jpg)"><img class="i" src="../Img/img_722.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600;--ls:0.12">RAG 구현 핵심 개념</p><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:1.13">벡터(Vector)</p><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:1.18">길이와 방향을 가지는 수학적 객체로, 데이터의 특성을 나타내는 숫자 배열</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:286.08;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:281.11;--f:18;color:#000000;--ls:1.09">임베딩(Embedding)</p><p class="t" style="--x:260.35;--y:306.35;--f:15.96;color:#000000;--ls:1.23">텍스트 같은 비정형 데이터를 모델이 이해할 수 있는 벡터 형태로 변환하는 과정이다</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 315.24L253.8 315.24L253.8 321.96L247.08 321.96Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:362.28;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:357.28;--f:18;color:#000000;--ls:1.07">벡터 데이터베이스 (Vector DB)</p><p class="t" style="--x:260.35;--y:382.53;--f:15.96;color:#000000;--ls:1.17">임베딩된 숫자 벡터를 저장하며, 유사도 기반 알고리즘을 사용해 유사한 결과를</p><p class="t" style="--x:260.35;--y:405.57;--f:15.96;color:#000000;--ls:1.22">효율적으로 검색하는 RAG 프레임워크에 필수적인 데이터베이스</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 391.44L253.8 391.44L253.8 398.16L247.08 398.16Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-149"><div class="slide-no">SLIDE 149</div><div class="slide" style="background-image:url(../Img/img_721.jpg)"><img class="i" src="../Img/img_722.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600;--ls:0.1">RAG 시스템 구현 단계</p><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:1.28">데이터 로드 및 전처리</p><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:0.92">PDF 등 문서를 시스템에 업로드하고, 분석하기 쉬운 작은 단위(chunk)로 분할</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:286.08;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:281.11;--f:18;color:#000000;--ls:1.38">임베딩 및 벡터 스토어 생성</p><p class="t" style="--x:260.35;--y:306.35;--f:15.96;color:#000000;--ls:1.29">전처리된 텍스트를 숫자 벡터로 변환(임베딩)하고, 이 벡터를 데이터베이스에 저장</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 315.24L253.8 315.24L253.8 321.96L247.08 321.96Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:367.2;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:362.18;--f:18;color:#000000;--ls:1.28">프롬프트 및 리트리버 생성</p><p class="t" style="--x:260.35;--y:387.42;--f:15.96;color:#000000;--ls:1.06">사용자의 질문을 벡터로 변환하여 DB의 문서 벡터들과 비교, 가장 유사한 문서를 검색</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 396.36L253.8 396.36L253.8 403.08L247.08 403.08Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_724.png" style="--x:218.28;--y:443.28;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:438.36;--f:18;color:#000000;--ls:1.33">언어 모델 생성 및 체인 실행</p><p class="t" style="--x:260.35;--y:463.6;--f:15.96;color:#000000;--ls:1.05">리트리버가 찾은 관련 문서를 질문과 결합하여 LLM이 최종 답변을 생성하도록 워크플로우 실행</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 472.44L253.8 472.44L253.8 479.16L247.08 479.16Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session05_03.html"><small>← 이전</small>Session05 · RAG 시스템 구현 단계별 워크플로우</a><a class="next" href="session06_00.html"><small>다음 →</small>Session06 · 세션 개요 · 학습 목표</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

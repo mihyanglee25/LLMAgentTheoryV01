@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>글로벌 AI 경쟁 구도와 시장 변화 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session02 · LLM 최신 기술 동향</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a class="active" aria-current="page" href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 02 · SECTION 02</div>
+<h1>글로벌 AI 경쟁 구도와 시장 변화</h1>
+<p class="lead">Session02_LLM 최신 기술 동향 · 원본 교안 Slide 44–46</p>
+<section class="slide-block" id="slide-44"><div class="slide-no">SLIDE 044</div><div class="slide" style="background-image:url(../Img/img_195.jpg)"><p class="t" style="--x:195.84;--y:232.02;--f:60;color:#000000;font-weight:800;--ls:4.03">글로벌 AI 경쟁 구도와</p><p class="t" style="--x:364.68;--y:304;--f:60.02;color:#000000;font-weight:800;--ls:5.14">시장 변화</p><p class="t" style="--x:412.56;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-1.4">02</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-45"><div class="slide-no">SLIDE 045</div><div class="slide" style="background-image:url(../Img/img_211.png)"><img class="i" src="../Img/img_212.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><img class="i" src="../Img/img_214.png" style="--x:778.8;--y:19.44;--w:163.8;--h:13.2" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.43">글로벌 AI 트렌드</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_218.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.6">글로벌 AI 트렌드 및 인사이트<span style="--f:18">(The 2025 AI Index Report, Stanford HAI)</span></p><img class="i" src="../Img/img_222.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M32.22 405.04C32.22 392.06 42.74 381.54 55.72 381.54L448.88 381.54C461.86 381.54 472.38 392.06 472.38 405.04L472.38 499.04C472.38 512.02 461.86 522.54 448.88 522.54L55.72 522.54C42.74 522.54 32.22 512.02 32.22 499.04L32.22 405.04" fill="none" stroke="#8678ff" stroke-width="1.5"/><path d="M68.76 113.16L435.72 113.16L435.72 357.24L68.76 357.24Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/></svg><img class="i" src="../Img/img_271.png" style="--x:79.8;--y:119.76;--w:348.24;--h:230.88" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M182.88 366.12L321.6 366.12L321.6 396.84L182.88 396.84Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:204.46;--y:369.93;--f:18;color:#ffffff;font-weight:600;--ls:0.96">AI 성능 향상</p><p class="t" style="--x:45.1;--y:409.3;--f:15;color:#000000;--ls:1.06">- AI 성능이 급격히 향상되며 인간 수준의</p><p class="t" style="--x:59.04;--y:429.09;--f:15;color:#000000;--ls:1.21">문제 해결 능력에 근접</p><p class="t" style="--x:45.1;--y:454.89;--f:15;color:#000000;--ls:0.97">- 최근 이미지 분류, 언어 이해, 수학 등 다양한 benchmark에서</p><p class="t" style="--x:59.04;--y:474.69;--f:15;color:#000000;--ls:1.16">빠르게 성능을 높이며 여러 영역에서 인간 수준에 도달</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M499.74 405.04C499.74 392.06 510.26 381.54 523.24 381.54L876.44 381.54C889.42 381.54 899.94 392.06 899.94 405.04L899.94 499.04C899.94 512.02 889.42 522.54 876.44 522.54L523.24 522.54C510.26 522.54 499.74 512.02 499.74 499.04L499.74 405.04" fill="none" stroke="#604fff" stroke-width="1.5"/><path d="M471.84 112.08L927.84 112.08L927.84 357.48L471.84 357.48Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/></svg><img class="i" src="../Img/img_272.jpg" style="--x:483.48;--y:127.56;--w:432.72;--h:214.44" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M630.48 366.12L769.2 366.12L769.2 396.84L630.48 396.84Z" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:651.82;--y:369.93;--f:18;color:#ffffff;font-weight:600;--ls:1.01">AI 기술 경쟁</p><p class="t" style="--x:509.3;--y:419.28;--f:15;color:#000000;--ls:1.08">- 미국이 주도하던 AI 분야에서 중국 등 다른 국가의 모델이</p><p class="t" style="--x:523.22;--y:439.08;--f:15;color:#000000;--ls:1.18">빠르게 성장하며 격차가 줄어들고 있음</p><p class="t" style="--x:509.3;--y:464.9;--f:15;color:#000000;--ls:0.67">- LLM 트렌드: 미국-중국 양강, 로컬 LLM 다양화</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-46"><div class="slide-no">SLIDE 046</div><div class="slide" style="background-image:url(../Img/img_211.png)"><img class="i" src="../Img/img_212.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><img class="i" src="../Img/img_214.png" style="--x:778.8;--y:19.44;--w:163.8;--h:13.2" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1">LLM 기술 트렌드</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_218.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><img class="i" src="../Img/img_220.png" style="--x:779.64;--y:19.2;--w:162.12;--h:13.44" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.6">글로벌 AI 트렌드 및 인사이트<span style="--f:18">(The 2025 AI Index Report, Stanford HAI)</span></p><img class="i" src="../Img/img_222.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.41">LLM은 대규모 모델 경쟁에서 개인화·지능화 중심으로 이동</p><img class="i" src="../Img/img_224.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:134.86;--f:15;color:#000000;--ls:0.95">- 멀티모달(Multimodal)과 에이전트(Agentic AI)가 차세대 흐름 주도</p><p class="t" style="--x:108.58;--y:160.66;--f:15;color:#000000;--ls:1">- 모델의 경량화와 개인 맞춤형 LLM 개발이 주요 연구 흐름</p><p class="t" style="--x:108.58;--y:192.98;--f:18;color:#000000;font-weight:600;--ls:0.96">GPT, Claude, Gemini, LLaMA 등 다양한 모델이 경쟁하며 기술 수준을 끌어올림</p><img class="i" src="../Img/img_224.png" style="--x:94.8;--y:199.08;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:223.13;--f:15;color:#000000;--ls:1.1">- 단순 언어 생성에서 벗어나 멀티모달, 에이전트형 AI 등으로 확장</p><p class="t" style="--x:108.58;--y:248.95;--f:15;color:#000000;--ls:0.86">- 오픈소스 모델(LLaMA, Mistral 등)이 다양하게 등장하며 경쟁 활발</p><p class="t" style="--x:108.58;--y:282.34;--f:18.02;color:#000000;font-weight:600;--ls:1.32">LLM은 빠른 기술 발전과 함께 산업·사회 전반으로 영향력 확장</p><img class="i" src="../Img/img_224.png" style="--x:94.8;--y:288.36;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:312.47;--f:15.02;color:#000000;--ls:0.93">- LLM은 인간과 협력하는 ‘지능형 조력자’로 진화하고 있음</p><p class="t" style="--x:108.58;--y:344.68;--f:18;color:#000000;font-weight:600;--ls:1.11">윤리, 보안, 신뢰성 확보가 AI 활용시 핵심 이슈로 부상</p><img class="i" src="../Img/img_224.png" style="--x:94.8;--y:350.64;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session02_01.html"><small>← 이전</small>Session02 · LLM 기술 발전의 최근 흐름과 동향</a><a class="next" href="session02_03.html"><small>다음 →</small>Session02 · LLM의 미래 방향과 기술 과제</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

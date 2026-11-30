@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>퀴즈 · 학습 정리 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session07 · 파인튜닝(Fine-tuning)</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a class="active" aria-current="page" href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 07 · REVIEW</div>
+<h1>퀴즈 · 학습 정리</h1>
+<p class="lead">Session07_파인튜닝(Fine-tuning) · 원본 교안 Slide 192–196</p>
+<section class="slide-block" id="slide-192"><div class="slide-no">SLIDE 192</div><div class="slide" style="background-image:url(../Img/img_959.png)"><img class="i" src="../Img/img_960.png" style="--x:0;--y:300.12;--w:960;--h:239.88" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:2.21">Q1</p><p class="t" style="--x:107.62;--y:108.02;--f:27.96;color:#ffffff;font-weight:600;--ls:0.64">사전학습은 주로 자가지도학습 방식으로 진행되며, 파인튜닝은 특정</p><p class="t" style="--x:114.94;--y:141.62;--f:27.96;color:#ffffff;font-weight:600;--ls:0.72">목적에 대한 추가 학습을 수행하며 주로 지도학습방식이 사용된다.</p><p class="t" style="--x:73.25;--y:394.8;--f:20.06;color:#000000;--ls:1.57">정답:</p><p class="t" style="--x:73.25;--y:426.33;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:392.54;--f:20.04;color:#000000">O</p><p class="t" style="--x:122.93;--y:424.05;--f:20.04;color:#000000;--ls:1.46">사전학습은 대규모 일반 텍스트를 사용해 언어의 기초 능력을 학습시키며 대부분 자가지도학습</p><p class="t" style="--x:122.93;--y:448.03;--f:20.06;color:#000000;--ls:1.42">방식으로 진행되지만, 파인튜닝은 사전 학습된 모델에 특정 목적에 대한 추가 학습을 수행하며</p><p class="t" style="--x:122.93;--y:472.08;--f:20.04;color:#000000;--ls:1.41">질문-답변 쌍과 같은 입력-출력 짝 데이터로 학습하는 지도학습 방식이 주로 사용됩니다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-193"><div class="slide-no">SLIDE 193</div><div class="slide" style="background-image:url(../Img/img_959.png)"><img class="i" src="../Img/img_960.png" style="--x:0;--y:300.12;--w:960;--h:239.88" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:0.14">Q2</p><p class="t" style="--x:67.92;--y:109.27;--f:27.96;color:#ffffff;font-weight:600;--ls:0.27">RAG는 LLM의 한계를 뛰어넘는 방식 중 하나로, 기존 모델을 다시 학습시켜</p><p class="t" style="--x:124.44;--y:142.89;--f:27.96;color:#ffffff;font-weight:600;--ls:0.67">특정 분야 지식과 업무 스타일을 모델에 반영하는 접근 방식이다.</p><p class="t" style="--x:73.25;--y:394.8;--f:20.06;color:#000000;--ls:1.57">정답:</p><p class="t" style="--x:73.25;--y:426.33;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:392.54;--f:20.04;color:#000000">X</p><p class="t" style="--x:122.93;--y:424.05;--f:20.04;color:#000000;--ls:1.12">모델을 다시 학습시켜 맞춤형 모델로 만드는 접근 방식은 **파인튜닝(Fine-tuning)**입니다. </p><p class="t" style="--x:122.93;--y:448.03;--f:20.06;color:#000000;--ls:1.39">검색증강생성(RAG)은 모델을 변경하지 않고, 외부 지식과 연동해 검색한 정보를 활용해</p><p class="t" style="--x:122.93;--y:472.08;--f:20.04;color:#000000;--ls:1.46">답변을 생성하는 방식입니다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-194"><div class="slide-no">SLIDE 194</div><div class="slide" style="background-image:url(../Img/img_959.png)"><img class="i" src="../Img/img_960.png" style="--x:0;--y:300.12;--w:960;--h:239.88" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:-0.29">Q3</p><p class="t" style="--x:89.38;--y:108.02;--f:27.96;color:#ffffff;font-weight:600;--ls:0.15">PEFT는 대규모 LLM 튜닝 시 GPU 메모리 한계와 시간 제약을 해결하기</p><p class="t" style="--x:127.06;--y:141.62;--f:27.96;color:#ffffff;font-weight:600;--ls:0.71">위해, 일부 파라미터만 업데이트하여 효율성을 높이는 방식이다.</p><p class="t" style="--x:73.25;--y:394.8;--f:20.06;color:#000000;--ls:1.57">정답:</p><p class="t" style="--x:73.25;--y:426.33;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:392.54;--f:20.04;color:#000000">O</p><p class="t" style="--x:122.93;--y:424.05;--f:20.04;color:#000000;--ls:0.98">PEFT는 대규모 LLM을 다룰 때 발생하는 GPU 메모리 한계, 시간 제약, 자원 효율성 이슈를</p><p class="t" style="--x:122.93;--y:448.03;--f:20.06;color:#000000;--ls:1.57">해결하기 위해 도입되었으며, 전체 파라미터가 아닌 일부 파라미터만 업데이트하여</p><p class="t" style="--x:122.93;--y:472.08;--f:20.04;color:#000000;--ls:1.44">효율적으로 파인튜닝하는 방식입니다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-195"><div class="slide-no">SLIDE 195</div><div class="slide" style="background-image:url(../Img/img_967.jpg)"><img class="i" src="../Img/img_968.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600">파인튜닝(Fine-tuning) 기본 개념</p><img class="i" src="../Img/img_968.png" style="--x:185.16;--y:334.08;--w:21.6;--h:28.08" alt=""><p class="t" style="--x:213.98;--y:335.61;--f:24;color:#000000;font-weight:600;--ls:-0.1">파인튜닝(Fine-tuning)과 RAG의 비교</p><img class="i" src="../Img/img_970.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:0.97">사전학습 (Pre-training)</p><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:1.17">대규모 범용 텍스트를 사용해 자가지도학습방식으로 언어 기초 능력을 학습시키는 과정</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_970.png" style="--x:218.28;--y:274.08;--w:22.44;--h:14.16" alt=""><p class="t" style="--x:242.66;--y:269.04;--f:18;color:#000000;--ls:0.89">파인튜닝 (Fine-tuning)</p><p class="t" style="--x:260.35;--y:294.28;--f:15.96;color:#000000;--ls:1.12">지도학습 방식으로 특정 목적(task)에 대한 추가 학습을 수행하여 모델 조정</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 303.24L253.8 303.24L253.8 309.84L247.08 309.84Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_970.png" style="--x:218.28;--y:378.24;--w:22.44;--h:14.16" alt=""><p class="t" style="--x:242.66;--y:373.2;--f:18;color:#000000;--ls:0.89">파인튜닝 (Fine-tuning)</p><p class="t" style="--x:260.35;--y:398.44;--f:15.96;color:#000000;--ls:1.26">기존 모델을 재학습해 특정 분야 지식과 스타일을 모델에 내재화하고 반영</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 407.28L253.8 407.28L253.8 414L247.08 414Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_970.png" style="--x:218.28;--y:447.36;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:442.37;--f:18;color:#000000;--ls:0.38">RAG</p><p class="t" style="--x:260.35;--y:467.61;--f:15.96;color:#000000;--ls:1.16">모델을 변경하지 않고, 외부 지식과 연동해 검색한 정보를 활용해 답변 생성</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 476.52L253.8 476.52L253.8 483.24L247.08 483.24Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-196"><div class="slide-no">SLIDE 196</div><div class="slide" style="background-image:url(../Img/img_967.jpg)"><img class="i" src="../Img/img_968.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600;--ls:-0.33">경량 튜닝(LoRA, Prompt-tuning) 소개</p><img class="i" src="../Img/img_968.png" style="--x:185.16;--y:297.6;--w:21.6;--h:28.08" alt=""><p class="t" style="--x:213.98;--y:299.16;--f:24;color:#000000;font-weight:600;--ls:-0.43">주요 PEFT 기법</p><img class="i" src="../Img/img_970.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:0.56">PEFT (Parameter-efficient Fine-tuning)</p><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:0.86">대규모 LLM 튜닝 시 발생하는 GPU 메모리 한계, 시간 제약, 자원 효율성 등의</p><p class="t" style="--x:260.35;--y:253.24;--f:15.96;color:#000000;--ls:1.34">이슈를 해결하기 위해 도입</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_970.png" style="--x:218.28;--y:340.44;--w:22.44;--h:14.16" alt=""><p class="t" style="--x:242.66;--y:335.37;--f:18;color:#000000;--ls:0.91">Soft Prompts: 모델이 문맥을 더 잘 잡도록 입력 앞부분에</p><p class="t" style="--x:242.66;--y:361.32;--f:18;color:#000000;--ls:1.28">학습된 힌트(프롬프트 벡터)를 붙여 행동 방식을 유도하는 방식</p><img class="i" src="../Img/img_970.png" style="--x:218.28;--y:396.24;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:391.29;--f:18;color:#000000;--ls:0.69">Reparametrization / Quantization-aware PEFT</p><p class="t" style="--x:242.66;--y:417.21;--f:18;color:#000000;--ls:1.34">: 내부 계산을 재파라미터화 하거나 저정밀 양자화와 결합해 효율적으로 학습하는 방식</p><img class="i" src="../Img/img_970.png" style="--x:218.28;--y:452.16;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:447.21;--f:18;color:#000000;--ls:0.6">LoRA(Low-Rank Adaptation)</p><p class="t" style="--x:242.66;--y:473.13;--f:18;color:#000000;--ls:1.07">: 자원 사용량과 학습 시간을 절감하며, 안정성, 운영 편의성, 배포 효율성 등</p><p class="t" style="--x:242.66;--y:499.05;--f:18;color:#000000;--ls:1.31">다양한 장점을 가지는 방식</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session07_03.html"><small>← 이전</small>Session07 · 경량 튜닝 소개 - LoRA</a><a class="next" href="session08_00.html"><small>다음 →</small>Session08 · 세션 개요 · 학습 목표</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

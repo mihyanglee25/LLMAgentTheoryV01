@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>효과적인 프롬프트 설계: Few-Shot 및 CoT 등 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session04 · 프롬프트 엔지니어링 이론</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a class="active" aria-current="page" href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 04 · SECTION 02</div>
+<h1>효과적인 프롬프트 설계: Few-Shot 및 CoT 등</h1>
+<p class="lead">Session04_프롬프트 엔지니어링 이론 · 원본 교안 Slide 98–100</p>
+<section class="slide-block" id="slide-98"><div class="slide-no">SLIDE 098</div><div class="slide" style="background-image:url(../Img/img_470.jpg)"><p class="t" style="--x:178.68;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:4.77">효과적인 프롬프트 설계</p><p class="t" style="--x:412.56;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-1.4">02</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-99"><div class="slide-no">SLIDE 099</div><div class="slide" style="background-image:url(../Img/img_480.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.69">프롬프트의 구성</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_481.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.39">프롬프트의 기본 구성요소</p><img class="i" src="../Img/img_483.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:397.97;--y:222.38;--f:15;color:#000000;--ls:1.25">모델에게 어떤 인물이나 전문가로서 행동할지를 지정함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M186.36 211.5C186.36 205.83 190.95 201.24 196.62 201.24L374.58 201.24C380.25 201.24 384.84 205.83 384.84 211.5L384.84 252.54C384.84 258.21 380.25 262.8 374.58 262.8L196.62 262.8C190.95 262.8 186.36 258.21 186.36 252.54L186.36 211.5" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:268.42;--y:208.72;--f:18;color:#ffffff;font-weight:600;--ls:1.64">역할</p><p class="t" style="--x:257.74;--y:232.48;--f:18;color:#ffffff;font-weight:600;--ls:0.99">(Role)</p><p class="t" style="--x:397.97;--y:291.38;--f:15;color:#000000;--ls:0.98">문제의 배경, 조건, 목적 등을 구체적으로 제시함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M186.36 280.5C186.36 274.83 190.95 270.24 196.62 270.24L374.58 270.24C380.25 270.24 384.84 274.83 384.84 280.5L384.84 321.54C384.84 327.21 380.25 331.8 374.58 331.8L196.62 331.8C190.95 331.8 186.36 327.21 186.36 321.54L186.36 280.5" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:268.3;--y:277.7;--f:18;color:#ffffff;font-weight:600;--ls:1.82">맥락</p><p class="t" style="--x:240.46;--y:301.44;--f:18.02;color:#ffffff;font-weight:600;--ls:1.13">(Context)</p><p class="t" style="--x:397.97;--y:360.36;--f:15;color:#000000;--ls:1.21">모델이 수행해야 할 작업이나 질문을 명확히 전달함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M186.36 349.4C186.36 343.72 190.96 339.12 196.64 339.12L374.56 339.12C380.24 339.12 384.84 343.72 384.84 349.4L384.84 390.52C384.84 396.2 380.24 400.8 374.56 400.8L196.64 400.8C190.96 400.8 186.36 396.2 186.36 390.52L186.36 349.4" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:268.42;--y:346.7;--f:18;color:#ffffff;font-weight:600;--ls:1.63">지시</p><p class="t" style="--x:228.82;--y:370.46;--f:18;color:#ffffff;font-weight:600;--ls:0.76">(Instruction)</p><p class="t" style="--x:397.97;--y:429.31;--f:15.02;color:#000000;--ls:0.92">응답의 형식, 구조, 길이 등을 구체적으로 요청함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M186.36 418.38C186.36 412.71 190.95 408.12 196.62 408.12L374.58 408.12C380.25 408.12 384.84 412.71 384.84 418.38L384.84 459.42C384.84 465.09 380.25 469.68 374.58 469.68L196.62 469.68C190.95 469.68 186.36 465.09 186.36 459.42L186.36 418.38" fill="#3f7efb" fill-rule="evenodd"/></svg><p class="t" style="--x:248.98;--y:415.68;--f:18;color:#ffffff;font-weight:600;--ls:1.35">출력 형식</p><p class="t" style="--x:212.5;--y:439.44;--f:18;color:#ffffff;font-weight:600;--ls:0.98">(Output format)</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.37">좋은 프롬프트는 구조에서 시작된다</p><img class="i" src="../Img/img_485.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:107.52;--y:134.09;--f:18.02;color:#000000;font-weight:600;--ls:1.27">역할, 맥락, 지시, 출력 형식을 포함해 구조화된 프롬프트를 만들면 효과적인 결과를 얻을 수 있음</p><img class="i" src="../Img/img_485.png" style="--x:93.72;--y:140.16;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-100"><div class="slide-no">SLIDE 100</div><div class="slide" style="background-image:url(../Img/img_480.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.7">프롬프트 작성 원칙</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_481.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.37">프롬프트 작성의 기본 원칙</p><img class="i" src="../Img/img_483.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:397.97;--y:185.02;--f:15;color:#000000;--ls:1.02">불필요한 모호함을 줄이고, 질문의 목적을 분명히 제시함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M186.36 174.18C186.36 168.51 190.95 163.92 196.62 163.92L374.58 163.92C380.25 163.92 384.84 168.51 384.84 174.18L384.84 215.22C384.84 220.89 380.25 225.48 374.58 225.48L196.62 225.48C190.95 225.48 186.36 220.89 186.36 215.22L186.36 174.18" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:259.9;--y:183.24;--f:18;color:#ffffff;font-weight:600;--ls:1.62">명확성</p><p class="t" style="--x:397.97;--y:253.99;--f:15;color:#000000;--ls:1.04">세부 조건(형식, 길이, 단계 등)을 구체적으로 명시함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M186.36 243.06C186.36 237.39 190.95 232.8 196.62 232.8L374.58 232.8C380.25 232.8 384.84 237.39 384.84 243.06L384.84 284.1C384.84 289.77 380.25 294.36 374.58 294.36L196.62 294.36C190.95 294.36 186.36 289.77 186.36 284.1L186.36 243.06" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:259.66;--y:252.21;--f:18;color:#ffffff;font-weight:600;--ls:1.79">구체성</p><p class="t" style="--x:397.97;--y:322.99;--f:15;color:#000000;--ls:1.16">모델이 이해할 수 있도록 배경 정보와 의도를 함께 제공함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M186.36 312.06C186.36 306.39 190.95 301.8 196.62 301.8L374.58 301.8C380.25 301.8 384.84 306.39 384.84 312.06L384.84 353.1C384.84 358.77 380.25 363.36 374.58 363.36L196.62 363.36C190.95 363.36 186.36 358.77 186.36 353.1L186.36 312.06" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:259.66;--y:321.17;--f:18.02;color:#ffffff;font-weight:600;--ls:1.73">맥락성</p><p class="t" style="--x:397.97;--y:391.97;--f:15;color:#000000;--ls:1.18">복잡한 문제는 단계별로 나누어 처리하도록 안내함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M186.36 381.06C186.36 375.39 190.95 370.8 196.62 370.8L374.58 370.8C380.25 370.8 384.84 375.39 384.84 381.06L384.84 422.1C384.84 427.77 380.25 432.36 374.58 432.36L196.62 432.36C190.95 432.36 186.36 427.77 186.36 422.1L186.36 381.06" fill="#3f7efb" fill-rule="evenodd"/></svg><p class="t" style="--x:259.78;--y:390.19;--f:18;color:#ffffff;font-weight:600;--ls:1.7">단계성</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.33">명확하고 구체적인 프롬프트일수록 더 정확한 결과를 얻을 수 있음</p><img class="i" src="../Img/img_485.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session04_01.html"><small>← 이전</small>Session04 · 프롬프트 엔지니어링</a><a class="next" href="session04_03.html"><small>다음 →</small>Session04 · 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

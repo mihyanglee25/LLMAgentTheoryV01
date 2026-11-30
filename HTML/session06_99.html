@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>퀴즈 · 학습 정리 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session06 · RAG 성능 이해와 개선</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a class="active" aria-current="page" href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 06 · REVIEW</div>
+<h1>퀴즈 · 학습 정리</h1>
+<p class="lead">Session06_RAG 성능 이해와 개선 · 원본 교안 Slide 167–170</p>
+<section class="slide-block" id="slide-167"><div class="slide-no">SLIDE 167</div><div class="slide" style="background-image:url(../Img/img_815.png)"><img class="i" src="../Img/img_816.png" style="--x:0;--y:300.12;--w:960;--h:239.88" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:2.21">Q1</p><p class="t" style="--x:54.36;--y:108.02;--f:27.96;color:#ffffff;font-weight:600;--ls:-0.26">Advanced RAG는 Query Rewriting, Reranking, Summarization과 같은</p><p class="t" style="--x:68.78;--y:141.98;--f:27.96;color:#ffffff;font-weight:600;--ls:0.07">Pre/Post Retrieval 기법을 사용하여 Na<span style="font-weight:400">ï</span>ve RAG보다 성능을 향상시킨다.</p><p class="t" style="--x:73.25;--y:394.8;--f:20.06;color:#000000;--ls:1.57">정답:</p><p class="t" style="--x:73.25;--y:426.33;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:392.54;--f:20.04;color:#000000">O</p><p class="t" style="--x:122.93;--y:424.41;--f:20.04;color:#000000;--ls:1.15">Advanced RAG(고급형 RAG)는 단순히 검색 결과를 모델에 넣어 답변을 생성하는 Naïve </p><p class="t" style="--x:122.93;--y:448.03;--f:20.06;color:#000000;--ls:1">RAG와 달리, 검색 전후(Pre/Post Retrieval) 기법(예: 검색 결과 중요도 순</p><p class="t" style="--x:122.93;--y:472.08;--f:20.04;color:#000000;--ls:1.14">재정렬(Reranking), 질문을 검색에 유리하게 변경(Query Rewriting) 등)을 사용하여 성능을</p><p class="t" style="--x:122.93;--y:496.08;--f:20.04;color:#000000;--ls:1.26">높인다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-168"><div class="slide-no">SLIDE 168</div><div class="slide" style="background-image:url(../Img/img_815.png)"><img class="i" src="../Img/img_816.png" style="--x:0;--y:300.12;--w:960;--h:239.88" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:0.14">Q2</p><p class="t" style="--x:86.76;--y:109.27;--f:27.96;color:#ffffff;font-weight:600;--ls:0.64">RAG의 정확도 평가에서, 답변이 검색된 문맥과 사실적으로 일치하는지</p><p class="t" style="--x:189.24;--y:142.89;--f:27.96;color:#ffffff;font-weight:600;--ls:0.56">평가하는 &#x27;사실성&#x27;은 검색 단계 평가의 주요 지표이다.</p><p class="t" style="--x:73.25;--y:394.8;--f:20.06;color:#000000;--ls:1.57">정답:</p><p class="t" style="--x:73.25;--y:426.33;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:392.54;--f:20.04;color:#000000">X</p><p class="t" style="--x:122.93;--y:424.05;--f:20.04;color:#000000;--ls:1.24">사실성(Faithfulness)은 답변이 문맥과 사실적으로 일치하는지 평가하는 생성 단계</p><p class="t" style="--x:122.93;--y:448.03;--f:20.06;color:#000000;--ls:1.15">평가(Generation Evaluation)의 주요 지표이다. 검색 단계 평가는 문맥포괄성, 문맥정확도, </p><p class="t" style="--x:122.93;--y:472.08;--f:20.04;color:#000000;--ls:1.39">문맥관련성 등을 평가한다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-169"><div class="slide-no">SLIDE 169</div><div class="slide" style="background-image:url(../Img/img_815.png)"><img class="i" src="../Img/img_816.png" style="--x:0;--y:300.12;--w:960;--h:239.88" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:-0.29">Q3</p><p class="t" style="--x:63.26;--y:108.02;--f:27.96;color:#ffffff;font-weight:600;--ls:0.57">긴 문서 처리 시 검색이 부정확해지고 속도가 느려지기 때문에, 문서를 &#x27;청크&#x27; </p><p class="t" style="--x:137.06;--y:141.62;--f:27.96;color:#ffffff;font-weight:600;--ls:0.61">단위로 잘게 나누는 과정이 RAG 맞춤형 설정에서 필수적이다.</p><p class="t" style="--x:73.25;--y:394.8;--f:20.06;color:#000000;--ls:1.57">정답:</p><p class="t" style="--x:73.25;--y:426.33;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:392.54;--f:20.04;color:#000000">O</p><p class="t" style="--x:122.93;--y:424.05;--f:20.04;color:#000000;--ls:1.32">문서를 AI가 이해하기 쉬운 청크 단위로 잘게 나누는 과정은 검색 정확도와 응답 속도를</p><p class="t" style="--x:122.93;--y:448.03;--f:20.06;color:#000000;--ls:1.31">향상시키기 위해 필수적이며, 이는 청크 사이즈, 오버랩, 청킹 알고리즘 등의 조절을 통해</p><p class="t" style="--x:122.93;--y:472.08;--f:20.04;color:#000000;--ls:1.59">이루어진다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-170"><div class="slide-no">SLIDE 170</div><div class="slide" style="background-image:url(../Img/img_836.jpg)"><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:0.92">Embeddings(문서 벡터화), Knowledge(임베딩과 검색 설정을 조합한 지식 기반 생성), </p><p class="t" style="--x:260.35;--y:253.24;--f:15.96;color:#000000;--ls:0.89">Evaluation(품질 정량 평가)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_837.png" style="--x:218.28;--y:301.92;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:296.9;--f:18;color:#000000;--ls:1.28">맞춤형 설정 튜닝 절차</p><p class="t" style="--x:260.35;--y:322.14;--f:15.96;color:#000000;--ls:0.95">Parsing &amp; Chunking (문서 나누기): 문서를 AI가 이해하기 쉬운 청크 단위로 잘게 나누어 검색</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 331.08L253.8 331.08L253.8 337.8L247.08 337.8Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:516.6;--y:342.64;--f:15.96;color:#000000;--ls:1.09">정확도와 응답 속도 향상</p><p class="t" style="--x:260.35;--y:373.41;--f:15.96;color:#000000;--ls:0.98">Embedding (벡터화): 청크를 숫자 벡터로 변환하여 벡터 DB에 저장</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 382.32L253.8 382.32L253.8 389.04L247.08 389.04Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:401.39;--f:15.96;color:#000000;--ls:0.95">Retrieval &amp; Rerank (검색 및 재정렬): 사용자의 질문과 유사한 의미를 가진 문서 추출</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 410.28L253.8 410.28L253.8 417L247.08 417Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:429.38;--f:15.96;color:#000000;--ls:0.87">Evaluation (평가): 생성된 Knowledge의 검색 및 응답 품질을 객관적으로 측정</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 438.24L253.8 438.24L253.8 444.96L247.08 444.96Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session06_02.html"><small>← 이전</small>Session06 · RAG 성능 향상 방법</a><a class="next" href="session07_00.html"><small>다음 →</small>Session07 · 세션 개요 · 학습 목표</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

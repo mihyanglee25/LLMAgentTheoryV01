@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>퀴즈 · 학습 정리 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session08 · LLM 에이전트(Agent)</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a class="active" aria-current="page" href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 08 · REVIEW</div>
+<h1>퀴즈 · 학습 정리</h1>
+<p class="lead">Session08_LLM 에이전트(Agent) · 원본 교안 Slide 216–220</p>
+<section class="slide-block" id="slide-216"><div class="slide-no">SLIDE 216</div><div class="slide" style="background-image:url(../Img/img_1075.png)"><img class="i" src="../Img/img_1076.png" style="--x:0;--y:280.56;--w:960;--h:259.44" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:2.21">Q1</p><p class="t" style="--x:78.72;--y:106.94;--f:27.96;color:#ffffff;font-weight:600;--ls:0.09">AI Agent는 기존 LLM(예: ChatGPT)과 달리 단순한 응답형 챗봇을 넘어</p><p class="t" style="--x:118.32;--y:140.52;--f:27.98;color:#ffffff;font-weight:600;--ls:0.25">‘결정 + 실행 + 학습’까지 수행하는 인공지능으로 발전한 형태이다.</p><p class="t" style="--x:73.25;--y:402.67;--f:20.04;color:#000000;--ls:1.59">정답:</p><p class="t" style="--x:73.25;--y:434.18;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:400.39;--f:20.04;color:#000000">O</p><p class="t" style="--x:122.93;--y:431.86;--f:20.06;color:#000000;--ls:1.27">AI Agent는 단순히 대화에 응답하는 챗봇이 아니라, 스스로 목표를 인식하고 행동하며 사용자를</p><p class="t" style="--x:122.93;--y:455.9;--f:20.04;color:#000000;--ls:1.48">대신해 독립적으로 작업을 완수하는 시스템이다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-217"><div class="slide-no">SLIDE 217</div><div class="slide" style="background-image:url(../Img/img_1075.png)"><img class="i" src="../Img/img_1076.png" style="--x:0;--y:280.56;--w:960;--h:259.44" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:0.14">Q2</p><p class="t" style="--x:191.76;--y:106.94;--f:27.96;color:#ffffff;font-weight:600;--ls:0.09">AI Agent의 핵심 구성 요소 중 Tools는 대화 내용 및</p><p class="t" style="--x:276.72;--y:140.52;--f:27.98;color:#ffffff;font-weight:600;--ls:0.56">사용자 정보를 기억하는 역할을 한다.</p><p class="t" style="--x:73.25;--y:402.67;--f:20.04;color:#000000;--ls:1.59">정답:</p><p class="t" style="--x:73.25;--y:434.18;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:400.39;--f:20.04;color:#000000">X</p><p class="t" style="--x:122.93;--y:431.86;--f:20.06;color:#000000;--ls:1.11">Planner는 목표 달성을 위한 단계적 계획 수립(단계적 추론)을 담당하며, Tools는 검색, 코드</p><p class="t" style="--x:122.93;--y:455.9;--f:20.04;color:#000000;--ls:1.16">실행, API 호출 등 외부 도구를 활용하는 역할을 한다. 대화 및 사용자 정보를 기억하는 것은</p><p class="t" style="--x:122.93;--y:479.9;--f:20.04;color:#000000;--ls:1.04">Memory의 역할이다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-218"><div class="slide-no">SLIDE 218</div><div class="slide" style="background-image:url(../Img/img_1075.png)"><img class="i" src="../Img/img_1076.png" style="--x:0;--y:280.56;--w:960;--h:259.44" alt=""><p class="t" style="--x:458.14;--y:45.6;--f:27.96;color:#ffffff;--ls:-0.29">Q3</p><p class="t" style="--x:107.28;--y:106.94;--f:27.96;color:#ffffff;font-weight:600;--ls:0.22">Workflow는 AI가 스스로 판단하고 행동하는 유연한 시스템인 반면, </p><p class="t" style="--x:72.6;--y:140.52;--f:27.98;color:#ffffff;font-weight:600;--ls:0.59">Agent는 사람이 정한 절차 중심의 결정론적이고 예측 가능한 시스템이다.</p><p class="t" style="--x:73.25;--y:402.67;--f:20.04;color:#000000;--ls:1.59">정답:</p><p class="t" style="--x:73.25;--y:434.18;--f:20.04;color:#000000;--ls:1.59">해설:</p><p class="t" style="--x:136.78;--y:242.76;--f:20.04;color:#000000">O</p><p class="t" style="--x:101.57;--y:245.11;--f:20.04;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 256.56C91.56 248.54 98.03 242.04 106.02 242.04C114.01 242.04 120.48 248.54 120.48 256.56C120.48 264.58 114.01 271.08 106.02 271.08C98.03 271.08 91.56 264.58 91.56 256.56" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:136.78;--y:285.5;--f:20.04;color:#000000">X</p><p class="t" style="--x:100.06;--y:286.58;--f:20.04;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M91.56 299.04C91.56 291.02 98.03 284.52 106.02 284.52C114.01 284.52 120.48 291.02 120.48 299.04C120.48 307.06 114.01 313.56 106.02 313.56C98.03 313.56 91.56 307.06 91.56 299.04" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:122.93;--y:400.39;--f:20.04;color:#000000">X</p><p class="t" style="--x:122.93;--y:431.86;--f:20.06;color:#000000;--ls:1.1">Workflow는 사람이 정한 절차 중심의 결정론적이고 예측 가능한 시스템이며, Agent는 AI가</p><p class="t" style="--x:122.93;--y:455.9;--f:20.04;color:#000000;--ls:1.44">스스로 판단하여 유연하게 복잡한 문제를 해결할 수 있는 시스템이다. 실제 서비스에서는 이 둘을</p><p class="t" style="--x:122.93;--y:479.9;--f:20.04;color:#000000;--ls:0.9">결합한 Agentic System 형태로 활용된다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-219"><div class="slide-no">SLIDE 219</div><div class="slide" style="background-image:url(../Img/img_1091.jpg)"><img class="i" src="../Img/img_1092.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600;--ls:0.12">Agent의 개념 및 특징</p><img class="i" src="../Img/img_1092.png" style="--x:185.16;--y:317.64;--w:21.6;--h:28.08" alt=""><p class="t" style="--x:213.98;--y:319.2;--f:24;color:#000000;font-weight:600;--ls:0.12">Agent의 핵심 구성 요소 및 작동 방식</p><img class="i" src="../Img/img_1094.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:0.99">Agent는 단순한 &quot;응답형 챗봇&quot;을 넘어선 &#x27;행동하는 AI&#x27;로 발전한 형태</p><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:0.89">Agent는 단순한 대화형 AI가 아니라 &#x27;결정 + 실행 + 학습&#x27;까지 수행하는 실행형 인공지능</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:256.62;--f:15.96;color:#000000;--ls:0.91">업무 자동화와 효율성 향상을 위해 Agent를 &quot;LLM 이후의 다음 단계&quot;로 빠르게 도입 중</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 265.56L253.8 265.56L253.8 272.28L247.08 272.28Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_1094.png" style="--x:218.28;--y:362.76;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:357.76;--f:18;color:#000000;--ls:0.97">AI Agent: &quot;보고 → 생각하고 → 행동하는&quot; 루프의 지능형 자동화 시스템</p><img class="i" src="../Img/img_1094.png" style="--x:218.28;--y:392.52;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:387.5;--f:18;color:#000000;--ls:1.26">핵심 구성 요소</p><p class="t" style="--x:260.35;--y:412.74;--f:15.96;color:#000000;--ls:0.68">LLM(두뇌), Planner(계획, CoT 기반), Tools(도구 사용), </p><p class="t" style="--x:260.35;--y:435.81;--f:15.96;color:#000000;--ls:0.92">Memory(기억), Loop &amp; Feedback(결과 검토 및 반복 실행)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 421.68L253.8 421.68L253.8 428.4L247.08 428.4Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-220"><div class="slide-no">SLIDE 220</div><div class="slide" style="background-image:url(../Img/img_1091.jpg)"><img class="i" src="../Img/img_1092.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600">Agent 유형 및 활용</p><img class="i" src="../Img/img_1094.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:0.8">Agent 유형</p><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:0.94">싱글 Agent: 하나의 목표 중심으로 독립적으로 동작</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:256.62;--f:15.96;color:#000000;--ls:0.9">멀티 Agent: 여러 Agent가 역할을 분담해 협업</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 265.56L253.8 265.56L253.8 272.28L247.08 272.28Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_1094.png" style="--x:218.28;--y:303.24;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:298.24;--f:18;color:#000000;--ls:0.79">Agent 활용</p><p class="t" style="--x:260.35;--y:323.49;--f:15.96;color:#000000;--ls:1.05">마케팅 분석, 고객 응대, 인사 문서 정리, 개발 보조 등 다양한 분야에서 활용</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 332.4L253.8 332.4L253.8 339.12L247.08 339.12Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_1094.png" style="--x:218.28;--y:370.08;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:365.08;--f:18;color:#000000;--ls:0.65">Workflow와 Agent의 차이</p><p class="t" style="--x:260.35;--y:390.33;--f:15.96;color:#000000;--ls:0.85">Workflow는 사람이 정한 절차 중심, Agent는 AI가 스스로 판단하고 행동하여</p><p class="t" style="--x:260.35;--y:413.37;--f:15.96;color:#000000;--ls:1.34">복잡한 문제 해결에 유연함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 399.24L253.8 399.24L253.8 405.96L247.08 405.96Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:438.26;--f:15.98;color:#000000;--ls:0.74">Workflow와 Agent의 자율성을 결합한 Agentic System 형태로 활용하여 효율 극대화</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 447.24L253.8 447.24L253.8 453.84L247.08 453.84Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session08_03.html"><small>← 이전</small>Session08 · Agent 활용 사례</a><a class="next" href="session09_00.html"><small>다음 →</small>Session09 · 세션 개요 · 학습 목표</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

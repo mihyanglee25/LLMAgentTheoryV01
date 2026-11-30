@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>세션 개요 · 학습 목표 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session06 · RAG 성능 이해와 개선</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a class="active" aria-current="page" href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 06 · OVERVIEW</div>
+<h1>Session06. RAG 성능 이해와 개선</h1>
+<p class="lead">Session06_RAG 성능 이해와 개선 · 원본 교안 Slide 150–152</p>
+<h2>이 세션의 학습 항목</h2><div class="grid">
+<a class="card" href="session06_01.html"><b>06-01</b>RAG의 정확도 평가</a>
+<a class="card" href="session06_02.html"><b>06-02</b>RAG 성능 향상 방법</a>
+<a class="card" href="session06_99.html"><b>퀴즈 · 학습 정리</b>OX 퀴즈와 세션 요약</a>
+</div><h2>원본 교안</h2>
+<section class="slide-block" id="slide-150"><div class="slide-no">SLIDE 150</div><div class="slide" style="background-image:url(../Img/img_732.jpg)"><p class="t" style="--x:343.39;--y:396.45;--f:24;color:#ffffff;--ls:1.04">LLM을 똑똑하게 쓰는 방법: </p><p class="t" style="--x:344.95;--y:425.23;--f:24.02;color:#ffffff;--ls:0.97">Knowledge 기반 RAG(2)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M254.28 391.56L706.69 391.56" fill="none" stroke="#ffffff" stroke-width="0.75"/><path d="M254.28 460.92L706.69 460.92" fill="none" stroke="#ffffff" stroke-width="0.75"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-151"><div class="slide-no">SLIDE 151</div><div class="slide" style="background-image:url(../Img/img_745.jpg)"><p class="t" style="--x:324.38;--y:111.26;--f:21.96;color:#7299ff;font-weight:600">1</p><p class="t" style="--x:371.66;--y:108.91;--f:24.02;color:#ffffff;--ls:1.39">RAG의 정확도 평가</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 130.68L341.28 133.87" fill="none" stroke="#7299ff" stroke-width="0.5"/></svg><p class="t" style="--x:324.38;--y:159.72;--f:21.98;color:#7299ff;font-weight:600">2</p><p class="t" style="--x:371.66;--y:157.39;--f:24.02;color:#ffffff;--ls:1.27">RAG 성능 향상 방법</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 178.68L341.28 181.87" fill="none" stroke="#7299ff" stroke-width="0.5"/></svg><p class="t" style="--x:324.38;--y:208.2;--f:21.98;color:#7299ff;font-weight:600">3</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 227.04L341.28 230.23" fill="none" stroke="#7299ff" stroke-width="0.5"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-152"><div class="slide-no">SLIDE 152</div><div class="slide" style="background-image:url(../Img/img_752.jpg)"><p class="t" style="--x:310.82;--y:215.35;--f:20.04;color:#ffffff;--ls:1.21">RAG의 정확도 평가의 개념을 설명할 수 있다.</p><p class="t" style="--x:276.7;--y:212.49;--f:21.96;color:#7299ff;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.48 225.54C264.48 216.16 272.08 208.56 281.46 208.56C290.84 208.56 298.44 216.16 298.44 225.54C298.44 234.92 290.84 242.52 281.46 242.52C272.08 242.52 264.48 234.92 264.48 225.54" fill="none" stroke="#7299ff" stroke-width="0.75"/></svg><p class="t" style="--x:310.82;--y:277.7;--f:20.04;color:#ffffff;--ls:1.34">RAG의 성능 향상 방법(청킹, 임베딩 모델, 후처리)에 대해</p><p class="t" style="--x:310.82;--y:301.7;--f:20.04;color:#ffffff;--ls:1.23">설명할 수 있다.</p><p class="t" style="--x:275.45;--y:277.67;--f:21.96;color:#7299ff;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.48 290.7C264.48 281.32 272.08 273.72 281.46 273.72C290.84 273.72 298.44 281.32 298.44 290.7C298.44 300.08 290.84 307.68 281.46 307.68C272.08 307.68 264.48 300.08 264.48 290.7" fill="none" stroke="#7299ff" stroke-width="0.75"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session05_99.html"><small>← 이전</small>Session05 · 퀴즈 · 학습 정리</a><a class="next" href="session06_01.html"><small>다음 →</small>Session06 · RAG의 정확도 평가</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session04 · 프롬프트 엔지니어링 이론</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a class="active" aria-current="page" href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 04 · SECTION 04</div>
+<h1>프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</h1>
+<p class="lead">Session04_프롬프트 엔지니어링 이론 · 원본 교안 Slide 112–116</p>
+<section class="slide-block" id="slide-112"><div class="slide-no">SLIDE 112</div><div class="slide" style="background-image:url(../Img/img_470.jpg)"><p class="t" style="--x:213.72;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:5.25">프롬프트 엔지니어링</p><p class="t" style="--x:296.16;--y:304;--f:60.02;color:#001029;font-weight:800;--ls:3.33">고급 기술 (II): </p><p class="t" style="--x:226.56;--y:376.05;--f:60;color:#001029;font-weight:800;--ls:4.71">최적화 및 전문 기법</p><p class="t" style="--x:410.76;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-1.7">04</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-113"><div class="slide-no">SLIDE 113</div><div class="slide" style="background-image:url(../Img/img_480.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.06">프롬프트 고급 기법: Directional Stimulus Prompting</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_481.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.41">프롬프트 엔지니어링 고급 기술(논문 검증)</p><img class="i" src="../Img/img_483.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:0.89">방향 자극 프롬프트 기법(Directional Stimulus Prompting)</p><img class="i" src="../Img/img_485.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:134.86;--f:15;color:#000000;--ls:1.14">- 더 정확한 답변을 얻기 위해 힌트를 생성하는 방법</p><p class="t" style="--x:108.58;--y:160.66;--f:15;color:#000000;--ls:0.9">- 힌트를 생성하는 LLM을 활용(Policy)해 힌트를 생성한 질문을 던져 답변을 얻는 방법</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M17.76 210.72L357 210.72L357 430.68L17.76 430.68Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/></svg><img class="i" src="../Img/img_532.jpg" style="--x:23.28;--y:216.36;--w:328.2;--h:208.56" alt=""><p class="t" style="--x:24.91;--y:440.3;--f:9.98;color:#000000;--ls:0.18">Guiding Large Language Models via Directional Stimulus Prompting. </p><p class="t" style="--x:24.91;--y:452.35;--f:9.96;color:#000000;--ls:0.03">Advances in Neural Information Processing Systems (NeurIPS,2023).</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M366.9 229.69C366.9 224.02 371.5 219.42 377.17 219.42L935.63 219.42C941.3 219.42 945.9 224.02 945.9 229.69L945.9 294.35C945.9 300.02 941.3 304.62 935.63 304.62L377.17 304.62C371.5 304.62 366.9 300.02 366.9 294.35L366.9 229.69" fill="#ffffff" fill-rule="evenodd" stroke="#8678ff" stroke-width="2"/></svg><p class="t" style="--x:374.62;--y:231.6;--f:14.04;color:#000000;font-weight:800;--ls:0.09">Standard Prompt</p><p class="t" style="--x:374.62;--y:256.08;--f:14.04;color:#000000;--ls:0.83">기사 내용: &quot;AI 기술이 최근 빠르게 발전하고 있습니다. 많은 기업이 이를 활용하고 있습니다.“</p><p class="t" style="--x:374.62;--y:274.56;--f:14.04;color:#000000;--ls:0.81">질문: &quot;이 기사를 요약해 주세요.&quot;</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M366.9 333.28C366.9 326.33 372.53 320.7 379.48 320.7L933.32 320.7C940.27 320.7 945.9 326.33 945.9 333.28L945.9 412.52C945.9 419.47 940.27 425.1 933.32 425.1L379.48 425.1C372.53 425.1 366.9 419.47 366.9 412.52L366.9 333.28" fill="#ffffff" fill-rule="evenodd" stroke="#8678ff" stroke-width="2"/></svg><p class="t" style="--x:375.29;--y:333.24;--f:14.04;color:#000000;font-weight:800;--ls:-0.2">Directional Stimulus Prompting</p><p class="t" style="--x:375.29;--y:357.72;--f:14.04;color:#000000;--ls:0.83">기사 내용: &quot;AI 기술이 최근 빠르게 발전하고 있습니다. 많은 기업이 이를 활용하고 있습니다.“</p><p class="t" style="--x:375.29;--y:376.2;--f:14.04;color:#000000;--ls:0.8">질문: &quot;이 기사를 요약해 주세요.“</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M375.24 409.41L450.78 409.41L526.32 409.41L526.32 410.13L450.78 410.13L375.24 410.13L375.24 409.41" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:375.29;--y:394.68;--f:14.04;color:#7677f5;--ls:0.54">힌트: &quot;AI 발전, 기업 활용&quot;</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-114"><div class="slide-no">SLIDE 114</div><div class="slide" style="background-image:url(../Img/img_480.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.08">프롬프트 고급 기법: Least to Most Prompting</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_481.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.41">프롬프트 엔지니어링 고급 기술(논문 검증)</p><img class="i" src="../Img/img_483.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M190.62 262.92C190.62 258.51 194.19 254.94 198.6 254.94L761.52 254.94C765.93 254.94 769.5 258.51 769.5 262.92L769.5 313.2C769.5 317.61 765.93 321.18 761.52 321.18L198.6 321.18C194.19 321.18 190.62 317.61 190.62 313.2L190.62 262.92" fill="#ffffff" fill-rule="evenodd" stroke="#8678ff" stroke-width="2"/></svg><p class="t" style="--x:197.54;--y:266.85;--f:14.04;color:#000000;font-weight:800;--ls:0.09">Standard Prompt</p><p class="t" style="--x:197.54;--y:291.31;--f:14.06;color:#000000;--ls:1.15">자동차가 어떻게 움직이나요?</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M190.62 344.72C190.62 337.88 196.16 332.34 203 332.34L757.12 332.34C763.96 332.34 769.5 337.88 769.5 344.72L769.5 422.68C769.5 429.52 763.96 435.06 757.12 435.06L203 435.06C196.16 435.06 190.62 429.52 190.62 422.68L190.62 344.72" fill="#ffffff" fill-rule="evenodd" stroke="#8678ff" stroke-width="2"/></svg><p class="t" style="--x:198.82;--y:344.09;--f:14.04;color:#000000;font-weight:800;--ls:-0.07">Least to Most Prompt</p><p class="t" style="--x:198.82;--y:368.55;--f:14.06;color:#000000;--ls:1.03">자동차 바퀴는 어떻게 회전하나요? 엔진이 바퀴를 움직이게 하는 과정을 설명해 주세요. </p><p class="t" style="--x:198.82;--y:387.07;--f:14.04;color:#000000;--ls:0.97">그 다음으로, 연료가 엔진에서 에너지로 변환되는 방식을 설명하고, </p><p class="t" style="--x:198.82;--y:405.55;--f:14.04;color:#000000;--ls:1.01">마지막으로 이 모든 과정이 자동차를 어떻게 움직이게 하는지 종합적으로 설명해 주세요.</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:0.62">Least to Most Prompting</p><img class="i" src="../Img/img_485.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:134.86;--f:15;color:#000000;--ls:0.79">- 최소에서 최대로 기법(Least to Most Prompting)은</p><p class="t" style="--x:122.5;--y:154.66;--f:15;color:#000000;--ls:1.15">복잡한 문제를 해결할 때 단계적으로 접근하는 방법</p><p class="t" style="--x:108.58;--y:180.48;--f:15;color:#000000;--ls:1.06">- 처음에는 간단한 프롬프트를 제공하고, 점점 더 복잡한 내용을 추가</p><p class="t" style="--x:108.58;--y:206.28;--f:15;color:#000000;--ls:1.28">- 중간 단계를 생각해놓고 서칭하는 개념</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-115"><div class="slide-no">SLIDE 115</div><div class="slide" style="background-image:url(../Img/img_480.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.26">프롬프트 고급 기법: RAG</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">3</p><img class="i" src="../Img/img_481.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.41">프롬프트 엔지니어링 고급 기술(논문 검증)</p><img class="i" src="../Img/img_483.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M308.58 241.76C308.58 233.67 315.15 227.1 323.24 227.1L901.96 227.1C910.05 227.1 916.62 233.67 916.62 241.76L916.62 337.84C916.62 345.93 910.05 352.5 901.96 352.5L323.24 352.5C315.15 352.5 308.58 345.93 308.58 337.84L308.58 241.76" fill="#ffffff" fill-rule="evenodd" stroke="#8678ff" stroke-width="2"/></svg><p class="t" style="--x:317.57;--y:243.89;--f:14.04;color:#000000;--ls:1.07">아래는 주요 단어와 이에 대해 정의된 사전입니다. 사전을 기반으로 질문에 답하세요</p><p class="t" style="--x:317.57;--y:262.37;--f:14.04;color:#000000;--ls:0.93">단어: &quot;알고리즘&quot; 정의: 문제를 해결하기 위해 명확하게 정의된 일련의 절차나 규칙. </p><p class="t" style="--x:317.57;--y:280.85;--f:14.04;color:#000000;--ls:0.92">단어: &quot;데이터베이스&quot; 정의: 데이터를 효율적으로 저장하고 검색할 수 있도록 조직화된 정보의 집합. </p><p class="t" style="--x:317.57;--y:299.33;--f:14.04;color:#000000;--ls:0.85">단어: &quot;API&quot; 정의: 애플리케이션이 서로 상호작용할 수 있도록 도와주는 인터페이스. </p><p class="t" style="--x:317.57;--y:317.79;--f:14.06;color:#000000;--ls:0.86">질문: &quot;알고리즘이 무엇인가요?&quot;</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M308.58 375.07C308.58 369.7 312.94 365.34 318.31 365.34L906.89 365.34C912.26 365.34 916.62 369.7 916.62 375.07L916.62 399.17C916.62 404.54 912.26 408.9 906.89 408.9L318.31 408.9C312.94 408.9 308.58 404.54 308.58 399.17L308.58 375.07" fill="#8678ff" fill-rule="evenodd" stroke="#7677f5" stroke-width="2"/></svg><p class="t" style="--x:316.13;--y:378.19;--f:14.04;color:#ffffff;--ls:0.97">답변: &quot;알고리즘은 문제를 해결하기 위해 명확하게 정의된 일련의 절차나 규칙입니다.&quot;</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:0.89">RAG 기법</p><img class="i" src="../Img/img_485.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:134.86;--f:15;color:#000000;--ls:0.93">- RAG Prompt란, 외부 문서에서 얻은 정보를 프롬프트에 직접 포함시켜</p><p class="t" style="--x:122.5;--y:154.66;--f:15;color:#000000;--ls:1.05">모델이 그 문맥을 근거로 답하도록 설계한 프롬프트 방식</p><p class="t" style="--x:108.58;--y:180.48;--f:15;color:#000000;--ls:1.24">- 최소화하고, 프롬프트에서 제공된 자료에 기반한 사실적·근거 중심의 답변을 유도</p><p class="t" style="--x:36;--y:423.64;--f:8.04;color:#000000;--ls:0.03">Lewis, Patrick, et al. “Retrieval-Augmented Generation for</p><p class="t" style="--x:36;--y:433.25;--f:8.04;color:#000000;--ls:-0.05">Knowledge-Intensive NLP Tasks.” NeurIPS 2020,</p><img class="i" src="../Img/img_541.png" style="--x:25.44;--y:212.52;--w:248.64;--h:200.64" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-116"><div class="slide-no">SLIDE 116</div><div class="slide" style="background-image:url(../Img/img_480.png)"><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M117.84 214.2L177.96 214.2L177.96 244.68L117.84 244.68Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:134.02;--y:219.89;--f:14.06;color:#ffffff;--ls:1.71">예시</p><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.26">프롬프트 고급 기법: RAG</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">3</p><img class="i" src="../Img/img_481.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.41">프롬프트 엔지니어링 고급 기술(논문 검증)</p><img class="i" src="../Img/img_483.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:185.18;--y:219.77;--f:15;color:#000000;--ls:1.06">이 일은 아주 아주 아주 중요한 거야! 정말 정말 정말</p><p class="t" style="--x:110.16;--y:148.94;--f:15.02;color:#000000;--ls:1.07">- 중요성이나 긴급성을 강조하는 메시지를 받으면 성능이 평균 8% 높아짐</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M232.44 253.56L727.56 253.56L727.56 502.56L232.44 502.56Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/></svg><img class="i" src="../Img/img_550.png" style="--x:251.88;--y:264.84;--w:456.24;--h:226.56" alt=""><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.43">감정프롬프트</p><img class="i" src="../Img/img_485.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:109.34;--y:182.06;--f:15;color:#000000;--ls:1.32">- 감정적으로 말하기</p><p class="t" style="--x:247.27;--y:502.37;--f:10.56;color:#000000;--ls:0.12">Large Language Models Understand and Can be Enhanced by Emotional Stimuli (Li et al., 2023)</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session04_03.html"><small>← 이전</small>Session04 · 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a><a class="next" href="session04_99.html"><small>다음 →</small>Session04 · 퀴즈 · 학습 정리</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

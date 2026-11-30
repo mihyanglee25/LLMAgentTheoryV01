@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>퀴즈 · 학습 정리 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session09 · MCP와 A2A 이론 이해하기</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a class="active" aria-current="page" href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 09 · REVIEW</div>
+<h1>퀴즈 · 학습 정리</h1>
+<p class="lead">Session09_MCP와 A2A 이론 이해하기 · 원본 교안 Slide 243–244</p>
+<section class="slide-block" id="slide-243"><div class="slide-no">SLIDE 243</div><div class="slide" style="background-image:url(../Img/img_1196.jpg)"><img class="i" src="../Img/img_1197.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600;--ls:-0.14">MCP(Model Context Protocol) 개념 및 필요성</p><img class="i" src="../Img/img_1199.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:0.78">MCP: AI 모델 또는 에이전트가 외부 시스템(API, DB, SaaS 등)과</p><p class="t" style="--x:242.66;--y:230.88;--f:18;color:#000000;--ls:1.22">연결해 일할 수 있도록 돕는 표준 프로토콜</p><p class="t" style="--x:260.35;--y:263.82;--f:15.96;color:#000000;--ls:0.95">2024년 앤트로픽이 공개 하였으며, 이 후 주요 AI 기업들이 채택</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 272.76L253.8 272.76L253.8 279.48L247.08 279.48Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:303.62;--f:15.96;color:#000000;--ls:1.01">기존 AI 시스템의 실시간 정보 및 외부 시스템 직접 접근 불가 한계를 극복 하며, </p><p class="t" style="--x:260.35;--y:326.64;--f:15.98;color:#000000;--ls:0.84">‘모델 중심 AI’를 ‘연결 중심 AI’로 전환 시킴</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 310.68L253.8 310.68L253.8 317.28L247.08 317.28Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:366.69;--f:15.96;color:#000000;--ls:1.01">AI 시스템이 직접 외부 시스템을 호출하지 않고, </p><p class="t" style="--x:260.35;--y:389.71;--f:15.98;color:#000000;--ls:1.22">중계 계층으로서 외부 시스템 연계를 표준화하여</p><p class="t" style="--x:260.35;--y:412.79;--f:15.96;color:#000000;--ls:1.08">보안 위험 감소, 실행 일관성 확보, 시스템 확장성 확장에 기여</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 375.6L253.8 375.6L253.8 382.32L247.08 382.32Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-244"><div class="slide-no">SLIDE 244</div><div class="slide" style="background-image:url(../Img/img_1196.jpg)"><img class="i" src="../Img/img_1197.png" style="--x:185.16;--y:169.08;--w:21.6;--h:28.2" alt=""><p class="t" style="--x:213.98;--y:170.64;--f:24.02;color:#000000;font-weight:600;--ls:-0.14">A2A (Agent-to-Agent) 프로토콜 개념 및 특징</p><img class="i" src="../Img/img_1197.png" style="--x:185.16;--y:317.64;--w:21.6;--h:28.08" alt=""><p class="t" style="--x:213.98;--y:319.2;--f:24;color:#000000;font-weight:600;--ls:-0.32">MCP와 A2A 비교</p><img class="i" src="../Img/img_1199.png" style="--x:218.28;--y:210;--w:22.44;--h:14.28" alt=""><p class="t" style="--x:242.66;--y:204.91;--f:18.02;color:#000000;--ls:0.96">A2A는 LLM 기반 AI 에이전트들이 서로 협업할 수 있도록 정의된 표준 프로토콜</p><p class="t" style="--x:260.35;--y:230.16;--f:15.98;color:#000000;--ls:0.88">A2A의 협업은 탐색, 인증, 통신의 세 단계를 거치며, 안전함, 유연함, 지속성을 특징으로 함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 239.16L253.8 239.16L253.8 245.88L247.08 245.88Z" fill="#41d1ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.35;--y:261.06;--f:15.96;color:#000000;--ls:1.21">AI가 여러 시스템과 데이터를 이해하고 연결해서 일할 수 있게 해주는 기술</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M247.08 270L253.8 270L253.8 276.72L247.08 276.72Z" fill="#41d1ff" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_1199.png" style="--x:218.28;--y:363.96;--w:22.44;--h:14.16" alt=""><p class="t" style="--x:242.66;--y:358.87;--f:18.02;color:#000000;--ls:0.75">Agent는 &#x27;자율적으로 일하는 AI&#x27;, MCP는 &#x27;AI의 외부 연결 규칙’, </p><p class="t" style="--x:242.66;--y:384.84;--f:18;color:#000000;--ls:1.02">A2A는 &#x27;AI 에이전트 간 협업 언어&#x27;로 이해할 수 있음</p><img class="i" src="../Img/img_1199.png" style="--x:218.28;--y:428.64;--w:22.44;--h:14.16" alt=""><p class="t" style="--x:242.66;--y:423.6;--f:18;color:#000000;--ls:1.23">두 기술이 함께 구현되면 기업은 AI를 실질적인 협업 파트너로 활용하여</p><p class="t" style="--x:242.66;--y:449.49;--f:18.02;color:#000000;--ls:1.21">지능형 자동화로 활용할 수 있음</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session09_04.html"><small>← 이전</small>Session09 · MCP와 A2A 비교</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

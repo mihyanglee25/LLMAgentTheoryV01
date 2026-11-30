@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>세션 개요 · 학습 목표 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session09 · MCP와 A2A 이론 이해하기</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a class="active" aria-current="page" href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 09 · OVERVIEW</div>
+<h1>Session09. MCP와 A2A 이론 이해하기</h1>
+<p class="lead">Session09_MCP와 A2A 이론 이해하기 · 원본 교안 Slide 221–223</p>
+<h2>이 세션의 학습 항목</h2><div class="grid">
+<a class="card" href="session09_01.html"><b>09-01</b>MCP 개념과 필요성</a>
+<a class="card" href="session09_02.html"><b>09-02</b>MCP의 작동 원리</a>
+<a class="card" href="session09_03.html"><b>09-03</b>A2A 최신 이론과 특징</a>
+<a class="card" href="session09_04.html"><b>09-04</b>MCP와 A2A 비교</a>
+<a class="card" href="session09_99.html"><b>퀴즈 · 학습 정리</b>OX 퀴즈와 세션 요약</a>
+</div><h2>원본 교안</h2>
+<section class="slide-block" id="slide-221"><div class="slide-no">SLIDE 221</div><div class="slide" style="background-image:url(../Img/img_1100.jpg)"><p class="t" style="--x:339.38;--y:396.45;--f:24;color:#ffffff;--ls:1.33">MCP와 A2A 이론 이해하기</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M280.92 391.56L680.1 391.56" fill="none" stroke="#ffffff" stroke-width="0.75"/><path d="M280.92 429.48L680.1 429.48" fill="none" stroke="#ffffff" stroke-width="0.75"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-222"><div class="slide-no">SLIDE 222</div><div class="slide" style="background-image:url(../Img/img_1113.jpg)"><p class="t" style="--x:324.38;--y:111.26;--f:21.96;color:#7299ff;font-weight:600">1</p><p class="t" style="--x:371.66;--y:108.91;--f:24.02;color:#ffffff;--ls:1.49">MCP 개념과 필요성</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 130.68L341.28 133.87" fill="none" stroke="#7299ff" stroke-width="0.5"/></svg><p class="t" style="--x:324.38;--y:161.42;--f:21.96;color:#7299ff;font-weight:600">2</p><p class="t" style="--x:371.66;--y:159.09;--f:24;color:#ffffff;--ls:1.3">MCP의 작동 원리</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 180.24L341.28 183.43" fill="none" stroke="#7299ff" stroke-width="0.5"/><path d="M343.51 178.92L341.28 182.11" fill="none" stroke="#7299ff" stroke-width="0.5"/></svg><p class="t" style="--x:324.38;--y:211.58;--f:21.96;color:#7299ff;font-weight:600">3</p><p class="t" style="--x:371.66;--y:209.25;--f:24;color:#ffffff;--ls:1.32">A2A 최신 이론과 특징</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 229.56L341.28 232.75" fill="none" stroke="#7299ff" stroke-width="0.5"/></svg><p class="t" style="--x:324.38;--y:261.69;--f:21.98;color:#7299ff;font-weight:600">4</p><p class="t" style="--x:371.66;--y:259.37;--f:24.02;color:#ffffff;--ls:0.9">MCP와 A2A 비교</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 279.72L341.28 282.91" fill="none" stroke="#7299ff" stroke-width="0.5"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-223"><div class="slide-no">SLIDE 223</div><div class="slide" style="background-image:url(../Img/img_1120.jpg)"><p class="t" style="--x:310.82;--y:178.39;--f:20.04;color:#ffffff;--ls:0.78">MCP(Model Context Protocol)의</p><p class="t" style="--x:310.82;--y:202.37;--f:20.06;color:#ffffff;--ls:1.39">기본 개념과 필요성을 이해할 수 있다.</p><p class="t" style="--x:276.7;--y:181.7;--f:21.96;color:#7299ff;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.48 194.7C264.48 185.32 272.08 177.72 281.46 177.72C290.84 177.72 298.44 185.32 298.44 194.7C298.44 204.08 290.84 211.68 281.46 211.68C272.08 211.68 264.48 204.08 264.48 194.7" fill="none" stroke="#7299ff" stroke-width="0.75"/></svg><p class="t" style="--x:310.82;--y:268.34;--f:20.04;color:#ffffff;--ls:1.03">A2A(Agent-to-Agent) 프로토콜의 최신 동향을 설명할 수 있다.</p><p class="t" style="--x:275.45;--y:268.31;--f:21.96;color:#7299ff;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.48 281.34C264.48 271.96 272.08 264.36 281.46 264.36C290.84 264.36 298.44 271.96 298.44 281.34C298.44 290.72 290.84 298.32 281.46 298.32C272.08 298.32 264.48 290.72 264.48 281.34" fill="none" stroke="#7299ff" stroke-width="0.75"/></svg><p class="t" style="--x:310.82;--y:330.31;--f:20.04;color:#ffffff;--ls:1">MCP와 A2A를 차이를 설명할 수 있다.</p><p class="t" style="--x:275.45;--y:330.28;--f:21.96;color:#7299ff;font-weight:600">3</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.48 343.26C264.48 333.88 272.08 326.28 281.46 326.28C290.84 326.28 298.44 333.88 298.44 343.26C298.44 352.64 290.84 360.24 281.46 360.24C272.08 360.24 264.48 352.64 264.48 343.26" fill="none" stroke="#7299ff" stroke-width="0.75"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session08_99.html"><small>← 이전</small>Session08 · 퀴즈 · 학습 정리</a><a class="next" href="session09_01.html"><small>다음 →</small>Session09 · MCP 개념과 필요성</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

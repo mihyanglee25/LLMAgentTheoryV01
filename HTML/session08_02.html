@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Agent의 유형 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session08 · LLM 에이전트(Agent)</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a class="active" aria-current="page" href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 08 · SECTION 02</div>
+<h1>Agent의 유형</h1>
+<p class="lead">Session08_LLM 에이전트(Agent) · 원본 교안 Slide 207–209</p>
+<section class="slide-block" id="slide-207"><div class="slide-no">SLIDE 207</div><div class="slide" style="background-image:url(../Img/img_999.jpg)"><p class="t" style="--x:290.4;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:3.82">Agent의 유형</p><p class="t" style="--x:412.56;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-1.4">02</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-208"><div class="slide-no">SLIDE 208</div><div class="slide" style="background-image:url(../Img/img_1012.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.32">싱글 Agent와 멀티 Agent</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_1013.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M529.68 129.12L879.48 129.12L879.48 483.6L529.68 483.6Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/></svg><img class="i" src="../Img/img_1044.png" style="--x:539.64;--y:141.48;--w:329.88;--h:329.88" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M560.88 154.56L686.4 154.56L686.4 190.32L560.88 190.32Z" fill="#ffffff" fill-rule="evenodd"/></svg><p class="t" style="--x:569.3;--y:161.58;--f:15.96;color:#082e42;font-weight:800;--ls:0.83">Single-agent</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M718.2 154.56L843.72 154.56L843.72 190.32L718.2 190.32Z" fill="#ffffff" fill-rule="evenodd"/></svg><p class="t" style="--x:732.48;--y:161.58;--f:15.96;color:#082e42;font-weight:800;--ls:0.64">Multi-agent</p><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.07">싱글 Agent</p><img class="i" src="../Img/img_1015.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M110.64 244.2L170.76 244.2L170.76 274.68L110.64 274.68Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:126.74;--y:249.99;--f:14.06;color:#ffffff;--ls:1.71">예시</p><p class="t" style="--x:177.58;--y:251.06;--f:15;color:#000000;--ls:0.93">간단한 Q/A, 간단 정보 생성(블로그 글 ),</p><p class="t" style="--x:177.58;--y:270.86;--f:15;color:#000000;--ls:0.98">기본 코드 작성 및 변환</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.35">하나의 목표 중심으로 독립적으로 동작</p><img class="i" src="../Img/img_1026.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:134.86;--f:15;color:#000000;--ls:1.04">- 하나의 에이전트가 추론, 계획, 도구 사용을 모두 수행</p><p class="t" style="--x:108.58;--y:160.66;--f:15;color:#000000;--ls:1.23">- 명확한 목표와 작업에서 강점을 가짐</p><p class="t" style="--x:108.58;--y:186.48;--f:15;color:#000000;--ls:1.44">- 설계가 간단함</p><p class="t" style="--x:108.58;--y:212.28;--f:15;color:#000000;--ls:1.04">- 한계: 복잡한 작업 시 수행능력 부족 및 품질 저하</p><p class="t" style="--x:90.79;--y:320.47;--f:24;color:#000000;font-weight:600">멀티 Agent</p><img class="i" src="../Img/img_1015.png" style="--x:62.76;--y:322.32;--w:23.76;--h:24.24" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M110.64 471.36L170.76 471.36L170.76 501.84L110.64 501.84Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:126.74;--y:477.17;--f:14.04;color:#ffffff;--ls:1.72">예시</p><p class="t" style="--x:177.94;--y:476.97;--f:15.02;color:#000000;--ls:0.85">보고서, 분석, 프로젝트 등 복잡 작업</p><p class="t" style="--x:108.58;--y:357.88;--f:18;color:#000000;font-weight:600;--ls:1.25">여러 Agent가 역할을 분담해 협업</p><img class="i" src="../Img/img_1026.png" style="--x:94.8;--y:363.84;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:388.03;--f:15;color:#000000;--ls:1.23">- 여러 에이전트가 협력하여 복잡한 목표를 수행</p><p class="t" style="--x:108.58;--y:413.83;--f:15;color:#000000;--ls:1.07">- 각 에이전트는 역할(Persona)과 도구 세트를 가지며 협업</p><p class="t" style="--x:108.58;--y:439.61;--f:15.02;color:#000000;--ls:1.28">- 복잡한 프로젝트에 적합</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-209"><div class="slide-no">SLIDE 209</div><div class="slide" style="background-image:url(../Img/img_1012.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.48">멀티 Agent의 유형</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_1013.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M265.08 244.68L694.92 244.68L694.92 491.52L265.08 491.52Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/></svg><img class="i" src="../Img/img_1048.jpg" style="--x:274.8;--y:251.16;--w:410.4;--h:233.88" alt=""><p class="t" style="--x:373.06;--y:501.79;--f:15;color:#000000;--ls:0.44">출처: T Masterman et al., 2024 </p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M9.18 69.48L117.83 69.48L117.83 98.28L9.18 98.28Z" fill="#8678ff" fill-rule="evenodd"/><path d="M117.82 69.48L267.82 69.48L267.82 98.28L117.82 98.28Z" fill="#8678ff" fill-rule="evenodd"/><path d="M267.82 69.48L602.82 69.48L602.82 98.28L267.82 98.28Z" fill="#8678ff" fill-rule="evenodd"/><path d="M602.82 69.48L950.82 69.48L950.82 98.28L602.82 98.28Z" fill="#8678ff" fill-rule="evenodd"/><path d="M117.82 68.98L117.82 237.83" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M267.82 68.98L267.82 237.83" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M602.82 68.98L602.82 237.83" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M8.68 98.28L951.32 98.28" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M8.68 144.63L951.32 144.63" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M8.68 190.98L951.32 190.98" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M9.18 68.98L9.18 237.83" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M950.82 68.98L950.82 237.83" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M8.68 69.48L951.32 69.48" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M8.68 237.33L951.32 237.33" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></svg><p class="t" style="--x:26.88;--y:71.68;--f:18;color:#ffffff;font-weight:600;--ls:1.33">구조 유형</p><p class="t" style="--x:155.81;--y:71.68;--f:18;color:#ffffff;font-weight:600;--ls:1.49">세부 유형</p><p class="t" style="--x:418.15;--y:71.68;--f:18;color:#ffffff;font-weight:600;--ls:1.63">설명</p><p class="t" style="--x:739.75;--y:71.68;--f:18;color:#ffffff;font-weight:600;--ls:1.55">구조 예시</p><p class="t" style="--x:42;--y:102.02;--f:15;color:#000000;--ls:1.33">수평형</p><p class="t" style="--x:20.16;--y:121.82;--f:15;color:#000000;--ls:0.65">(Horizontal)</p><p class="t" style="--x:171.17;--y:102.02;--f:15;color:#000000;--ls:1.42">협업형</p><p class="t" style="--x:140.81;--y:121.82;--f:15;color:#000000;--ls:0.87">(Cooperative)</p><p class="t" style="--x:320.11;--y:102.02;--f:15;color:#8170f6;--ls:1.1">모든 에이전트가 동등한 권한<span style="color:#000000">을 갖고</span></p><p class="t" style="--x:322.03;--y:121.82;--f:15;color:#000000;--ls:1.38">상호 대화·피드백 하며 결과를 개선</p><p class="t" style="--x:689.59;--y:111.94;--f:15;color:#000000;--ls:0.28">리서처 ↔ 라이터 ↔ 분석가</p><p class="t" style="--x:42;--y:148.39;--f:15;color:#000000;--ls:1.33">수직형</p><p class="t" style="--x:28.8;--y:168.19;--f:15;color:#000000;--ls:0.81">(Vertical)</p><p class="t" style="--x:171.41;--y:148.39;--f:15;color:#000000;--ls:1.29">감독형</p><p class="t" style="--x:146.09;--y:168.19;--f:15;color:#000000;--ls:0.63">(Supervised)</p><p class="t" style="--x:278.59;--y:148.39;--f:15;color:#000000;--ls:1.41">최상위 <span style="color:#8678ff">감독자 에이전트가 평가·지시</span>하고 나머지</p><p class="t" style="--x:317.47;--y:168.19;--f:15;color:#000000;--ls:1.12">에이전트는 역할 수행 및 피드백 반영</p><p class="t" style="--x:663.79;--y:158.28;--f:15;color:#000000;--ls:0.99">감독자 → 개발자 → 피드백 → 개선</p><p class="t" style="--x:42;--y:194.71;--f:15.02;color:#000000;--ls:1.31">수직형</p><p class="t" style="--x:28.8;--y:214.56;--f:15;color:#000000;--ls:0.81">(Vertical)</p><p class="t" style="--x:171.05;--y:194.71;--f:15.02;color:#000000;--ls:1.52">위계형</p><p class="t" style="--x:144.53;--y:214.56;--f:15;color:#000000;--ls:0.76">(Hierarchical)</p><p class="t" style="--x:290.11;--y:194.71;--f:15.02;color:#000000;--ls:1.21">감독형의 확장 구조. <span style="color:#8678ff">팀·서브팀 </span>단위의 계층적</p><p class="t" style="--x:313.03;--y:214.56;--f:15;color:#000000;--ls:1.31">실행. 내부에서도 감독·분업 구조 존재</p><p class="t" style="--x:621.07;--y:204.65;--f:15;color:#000000;--ls:1.16">상위 감독 → 리서치팀/문서팀 → 하위 모델/도구</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session08_01.html"><small>← 이전</small>Session08 · Agent란?</a><a class="next" href="session08_03.html"><small>다음 →</small>Session08 · Agent 활용 사례</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

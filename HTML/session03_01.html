@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>토큰(Token)과 토큰화 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session03 · LLM 핵심 용어와 개념</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a class="active" aria-current="page" href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 03 · SECTION 01</div>
+<h1>토큰(Token)과 토큰화</h1>
+<p class="lead">Session03_LLM 핵심 용어와 개념 · 원본 교안 Slide 65–68</p>
+<section class="slide-block" id="slide-65"><div class="slide-no">SLIDE 065</div><div class="slide" style="background-image:url(../Img/img_364.jpg)"><p class="t" style="--x:175.8;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:3.87">토큰(Token)과 토큰화</p><p class="t" style="--x:421.2;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-3.11">01</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-66"><div class="slide-no">SLIDE 066</div><div class="slide" style="background-image:url(../Img/img_337.png)"><img class="i" src="../Img/img_338.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.81">토큰과 토큰화</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_340.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.21">LLM이 자연어를 바로 이해하지 못하는 이유</p><img class="i" src="../Img/img_342.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.58;--y:171.91;--f:18;color:#000000;font-weight:600;--ls:1.22">LLM이 자연어를 이해하기 위해 필요한 과정: 토큰화</p><img class="i" src="../Img/img_344.png" style="--x:94.8;--y:176.28;--w:9.96;--h:11.28" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M88.45 281.39L271.17 281.39L271.17 311.86L88.45 311.86Z" fill="#8678ff" fill-rule="evenodd"/><path d="M271.17 281.39L871.55 281.39L871.55 311.86L271.17 311.86Z" fill="#8678ff" fill-rule="evenodd"/><path d="M271.17 280.89L271.17 403.79" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M87.95 311.86L872.05 311.86" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M87.95 342.34L872.05 342.34" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M87.95 372.82L872.05 372.82" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M88.45 280.89L88.45 403.79" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M871.55 280.89L871.55 403.79" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M87.95 281.39L872.05 281.39" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M87.95 403.29L872.05 403.29" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></svg><p class="t" style="--x:162.58;--y:284.25;--f:18;color:#ffffff;font-weight:600;--ls:1.74">단계</p><p class="t" style="--x:534.17;--y:284.25;--f:18;color:#ffffff;font-weight:600;--ls:1.59">핵심 개념</p><p class="t" style="--x:123.46;--y:317.76;--f:15;color:#000000;--ls:0.94">말뭉치 (Corpus)</p><p class="t" style="--x:317.06;--y:317.76;--f:15;color:#000000;--ls:1.03">모델을 학습시키기 위해 수집된 대규모 텍스트 데이터(뉴스, 대화, 리뷰, 문서 등)</p><p class="t" style="--x:137.62;--y:348.24;--f:15;color:#000000;--ls:0.67">토큰(Token)</p><p class="t" style="--x:310.46;--y:348.24;--f:15;color:#000000;--ls:1.34">텍스트를 모델이 계산 가능한 최소 단위로 나눈 형태(단어·부분단어·문장부호 등)</p><p class="t" style="--x:106.66;--y:378.72;--f:15;color:#000000;--ls:0.64">토큰화(Tokenization)</p><p class="t" style="--x:342.98;--y:378.72;--f:15;color:#000000;--ls:1.1">자연어를 토큰 단위로 분리해, 모델이 처리 가능한 형태로 변환하는 과정</p><p class="t" style="--x:121.15;--y:207.91;--f:15;color:#000000;--ls:1.02">- 토큰으로 나누는 이유? LLM이 자연어를 이해할 수 있게 하기 위해서!</p><p class="t" style="--x:121.15;--y:233.68;--f:15.02;color:#000000;--ls:0.99">- LLM이 자연어를 이해하고 구분하기 위해서는 말뭉치(Corpus)를 일정한 단위인 토큰(Token)으로 나뉘어야 함</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.41">인간은 자연어를 의미 기반으로 이해하지만, </p><p class="t" style="--x:108.58;--y:128.47;--f:18;color:#000000;font-weight:600;--ls:1.21">LLM은 계산 가능한 형태로 변환하는 전처리 단계가 필요</p><img class="i" src="../Img/img_344.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-67"><div class="slide-no">SLIDE 067</div><div class="slide" style="background-image:url(../Img/img_337.png)"><img class="i" src="../Img/img_338.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.7">토큰의 정의 및 역할</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_340.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.15">토큰(Token)</p><img class="i" src="../Img/img_342.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M77.38 316L267.42 316L267.42 344.8L77.38 344.8Z" fill="#8678ff" fill-rule="evenodd"/><path d="M267.43 316L454.95 316L454.95 344.8L267.43 344.8Z" fill="#8678ff" fill-rule="evenodd"/><path d="M454.95 316L900.4 316L900.4 344.8L454.95 344.8Z" fill="#8678ff" fill-rule="evenodd"/><path d="M267.43 315.5L267.43 515.9" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M454.95 315.5L454.95 515.9" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.88 344.8L900.9 344.8" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.88 393.34L900.9 393.34" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.88 445.11L900.9 445.11" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M77.38 315.5L77.38 515.9" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M900.4 315.5L900.4 515.9" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.88 316L900.9 316" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.88 515.4L900.9 515.4" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></svg><p class="t" style="--x:155.21;--y:318.02;--f:18;color:#ffffff;font-weight:600;--ls:1.63">방식</p><p class="t" style="--x:315.86;--y:318.02;--f:18;color:#ffffff;font-weight:600;--ls:1.43">기술적 성격</p><p class="t" style="--x:660.6;--y:318.26;--f:18;color:#ffffff;font-weight:600;--ls:1.63">방식</p><p class="t" style="--x:110.78;--y:359.74;--f:15;color:#000000;--ls:1.19">형태소 기반 토큰화</p><p class="t" style="--x:314.06;--y:359.74;--f:15;color:#000000;--ls:1.1">언어 규칙 기반</p><p class="t" style="--x:462.19;--y:349.58;--f:15;color:#000000;--ls:1.14">문장을 단어의 <span style="color:#604fff">의미 단위</span>(형태소) 로 나눔</p><p class="t" style="--x:462.19;--y:368.18;--f:15;color:#000000;--ls:0.91">예) 명사, 동사 어간, 조사, 어미</p><p class="t" style="--x:133.97;--y:409.87;--f:15.02;color:#000000;--ls:0.39">WordPiece</p><p class="t" style="--x:283.8;--y:409.87;--f:15.02;color:#000000;--ls:1.05">통계 기반 서브워드 방식</p><p class="t" style="--x:462.19;--y:399.22;--f:15;color:#000000;--ls:1.09">단어를 서브워드(작은 단어 조각)로 분해한 뒤, 학습 데이터의 사용</p><p class="t" style="--x:462.19;--y:419.98;--f:15;color:#000000;--ls:1.08">패턴을 기반으로 <span style="color:#604fff">가장 적합한 조합을 선택해 토큰</span>을 구성하는 방식</p><p class="t" style="--x:84.02;--y:470.95;--f:15;color:#000000;--ls:0.4">BPE (Byte Pair Encoding)</p><p class="t" style="--x:283.7;--y:470.95;--f:15;color:#000000;--ls:1.07">빈도 기반 서브워드 방식</p><p class="t" style="--x:462.19;--y:451.01;--f:15;color:#000000;--ls:1.01">단어를 서브워드로 나눈 뒤, 자주 함께 등장하는 문자 쌍을 반복적으</p><p class="t" style="--x:462.19;--y:470.81;--f:15;color:#000000;--ls:1.13">로 병합해 토큰을 생성하는 방식</p><p class="t" style="--x:462.19;--y:490.61;--f:15;color:#000000;--ls:1.12">의미 기준이 아닌 <span style="color:#604fff">사용 빈도(패턴)에 따라 토큰을 합치는 것이 특징</span></p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M156 201.84C156 158.1 191.46 122.64 235.2 122.64C278.94 122.64 314.4 158.1 314.4 201.84C314.4 245.58 278.94 281.04 235.2 281.04C191.46 281.04 156 245.58 156 201.84" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:218.18;--y:191.28;--f:18;color:#ffffff;font-weight:600;--ls:1.45">토큰</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M323.82 149.1C323.82 134.52 335.64 122.7 350.22 122.7L784.38 122.7C798.96 122.7 810.78 134.52 810.78 149.1L810.78 254.7C810.78 269.28 798.96 281.1 784.38 281.1L350.22 281.1C335.64 281.1 323.82 269.28 323.82 254.7L323.82 149.1" fill="none" stroke="#7677f5" stroke-width="1.5" stroke-dasharray="1.5 1.5"/></svg><p class="t" style="--x:337.68;--y:153.67;--f:15;color:#000000;--ls:1.01">- LLM이 문장을 이해하고 생성할 때 사용하는 가장 작은 단위</p><p class="t" style="--x:337.68;--y:179.47;--f:15;color:#000000;--ls:1.06">- 일반적으로 단어, 문장부호, 또는 단어의 일부분이 하나의 토큰이 됨</p><p class="t" style="--x:337.68;--y:205.27;--f:15;color:#000000;--ls:1.31">- 토큰화 방식에 따라 다양하게 나뉨</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M356.76 241.89L369.18 241.89L369.18 238.2L376.56 245.58L369.18 252.96L369.18 249.27L356.76 249.27L356.76 241.89" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:383.83;--y:236.69;--f:15;color:#000000;--ls:1.01">형태소와 같은 의미기반, 패턴 기반 등</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-68"><div class="slide-no">SLIDE 068</div><div class="slide" style="background-image:url(../Img/img_337.png)"><img class="i" src="../Img/img_338.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:2.03">토큰화의 실제 예시</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">3</p><img class="i" src="../Img/img_340.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.64">문장이 모델 안에서 쪼개지는 방식 이해하기</p><img class="i" src="../Img/img_342.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.58;--y:137.9;--f:18.02;color:#000000;font-weight:600;--ls:1.33">토큰ID: 토큰(단어/서브워드/기호 등)을 모델이 계산할 수 있도록 숫자로 변환한 값</p><img class="i" src="../Img/img_344.png" style="--x:94.8;--y:144;--w:9.96;--h:11.28" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M271.2 285.6L363.48 285.6L363.48 329.04L271.2 329.04Z" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:281.02;--y:289.44;--f:14.04;color:#ffffff;--ls:0.5">Wordpiece</p><p class="t" style="--x:283.78;--y:306.24;--f:14.04;color:#ffffff;--ls:1.3">기반토큰화</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M271.2 202.32L363.48 202.32L363.48 245.76L271.2 245.76Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:281.86;--y:206.13;--f:14.04;color:#ffffff;--ls:1.14">형태소 기반</p><p class="t" style="--x:297.22;--y:222.93;--f:14.04;color:#ffffff;--ls:1.3">토큰화</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M65.64 253.68L209.64 253.68L209.64 360.72L65.64 360.72Z" fill="none" stroke="#9f6ce8" stroke-width="0.75" stroke-linejoin="round"/></svg><p class="t" style="--x:105.6;--y:287.83;--f:15;color:#000000;--ls:1.11">“갤럭시가</p><p class="t" style="--x:82.68;--y:307.63;--f:15;color:#000000;--ls:0.97">출시되었습니다.”</p><p class="t" style="--x:462.58;--y:252.5;--f:15;color:#000000;--ls:0.9">- 의미 단위(형태소) 기준 분리, 토큰수: 6 </p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M271.2 368.64L363.48 368.64L363.48 412.08L271.2 412.08Z" fill="#3f7efb" fill-rule="evenodd"/></svg><p class="t" style="--x:290.14;--y:372.53;--f:14.06;color:#ffffff;--ls:0.24">BPE 기반</p><p class="t" style="--x:297.22;--y:389.37;--f:14.04;color:#ffffff;--ls:1.3">토큰화</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M404.4 285.6L471 285.6L471 329.04L404.4 329.04Z" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:418.2;--y:297.84;--f:14.04;color:#ffffff;--ls:0.46">토큰ID</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M471 285.6L941.04 285.6L941.04 329.04L471 329.04Z" fill="none" stroke="#9f6ce8" stroke-width="0.75" stroke-linejoin="round"/></svg><p class="t" style="--x:482.95;--y:297.82;--f:15;color:#000000;--ls:0.63">[&quot;갤&quot;, &quot;##럭&quot;, &quot;##시&quot;, &quot;가&quot;, &quot;출&quot;, &quot;##시&quot;, &quot;##되었&quot;, &quot;##습니다&quot;, &quot;.&quot;]</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M404.4 202.2L471 202.2L471 245.64L404.4 245.64Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:418.2;--y:214.41;--f:14.04;color:#ffffff;--ls:0.46">토큰ID</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M471 202.2L941.04 202.2L941.04 245.64L471 245.64Z" fill="none" stroke="#9f6ce8" stroke-width="0.75" stroke-linejoin="round"/></svg><p class="t" style="--x:566.74;--y:214.39;--f:15;color:#000000;--ls:0.44">[&quot;갤럭시&quot;, &quot;가&quot;, &quot;출시&quot;, &quot;되었&quot;, &quot;습니다&quot;, &quot;.&quot;]</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M404.4 369L471 369L471 412.44L404.4 412.44Z" fill="#3f7efb" fill-rule="evenodd"/></svg><p class="t" style="--x:418.2;--y:381.26;--f:14.04;color:#ffffff;--ls:0.46">토큰ID</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M471 369L941.04 369L941.04 412.44L471 412.44Z" fill="none" stroke="#9f6ce8" stroke-width="0.75" stroke-linejoin="round"/></svg><p class="t" style="--x:566.74;--y:381.19;--f:15.02;color:#000000;--ls:0.42">[&quot;갤&quot;, &quot;럭시&quot;, &quot;가&quot;, &quot;출시&quot;, &quot;되었습니다&quot;, &quot;.&quot;]</p><p class="t" style="--x:296.33;--y:498.93;--f:18;color:#000000;font-weight:600;--ls:1.45">같은 문장도 토크나이저에 따라 토큰 개수가 달라짐</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M934.74 443.58C934.74 452.2 933.58 459.18 932.14 459.18L511.52 459.18C510.08 459.18 508.92 466.16 508.92 474.78C508.92 466.16 507.75 459.18 506.32 459.18L68.3 459.18C66.86 459.18 65.7 452.2 65.7 443.58" fill="none" stroke="#7969ee" stroke-width="3"/><path d="M368.76 304.74L387.24 304.74L387.24 300.48L395.76 309L387.24 317.52L387.24 313.26L368.76 313.26L368.76 304.74" fill="#000000" fill-rule="evenodd"/></svg><p class="t" style="--x:371.93;--y:292.89;--f:18;color:#ffffff;--ls:-0.62">....</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M368.76 219.9L387.24 219.9L387.24 215.64L395.76 224.16L387.24 232.68L387.24 228.42L368.76 228.42L368.76 219.9" fill="#000000" fill-rule="evenodd"/></svg><p class="t" style="--x:371.93;--y:208.03;--f:18;color:#ffffff;--ls:-0.62">....</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M368.76 388.26L387.24 388.26L387.24 384L395.76 392.52L387.24 401.04L387.24 396.78L368.76 396.78L368.76 388.26" fill="#000000" fill-rule="evenodd"/></svg><p class="t" style="--x:371.93;--y:376.39;--f:18.02;color:#ffffff;--ls:-0.62">....</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.28">토큰화: 문장을 모델이 이해할 수 있는 작은 조각으로 분리하는 과정</p><img class="i" src="../Img/img_344.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:462.58;--y:339.65;--f:15;color:#000000;--ls:0.86">- 단어를 서브워드로 분해, 토큰수: 9 </p><p class="t" style="--x:472.32;--y:419.33;--f:15;color:#000000;--ls:0.88">- 자주 등장하는 문자 조합을 병합하여 토큰 생성 , 토큰수: 6 </p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M209.64 307.25L271.21 224.04" fill="none" stroke="#9185ff" stroke-width="0.75"/><path d="M209.64 307.2L271.21 307.28" fill="none" stroke="#9185ff" stroke-width="0.75"/><path d="M209.64 307.2L271.21 390.39" fill="none" stroke="#9185ff" stroke-width="0.75"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session03_00.html"><small>← 이전</small>Session03 · 세션 개요 · 학습 목표</a><a class="next" href="session03_02.html"><small>다음 →</small>Session03 · 임베딩(Embedding)과 의미 공간</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

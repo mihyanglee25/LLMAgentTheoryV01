@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>경량 튜닝 소개 - LoRA | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session07 · 파인튜닝(Fine-tuning)</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a class="active" aria-current="page" href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 07 · SECTION 03</div>
+<h1>경량 튜닝 소개 - LoRA</h1>
+<p class="lead">Session07_파인튜닝(Fine-tuning) · 원본 교안 Slide 187–191</p>
+<section class="slide-block" id="slide-187"><div class="slide-no">SLIDE 187</div><div class="slide" style="background-image:url(../Img/img_864.jpg)"><p class="t" style="--x:183.84;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:3.25">경량 튜닝 소개 - LoRA</p><p class="t" style="--x:411.84;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-2.09">03</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-188"><div class="slide-no">SLIDE 188</div><div class="slide" style="background-image:url(../Img/img_877.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:0.94">경량 튜닝: LoRA</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_878.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:95.71;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.26">LoRA(Low-Rank Adaptation)의 개념</p><img class="i" src="../Img/img_880.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M139.8 122.64L464.52 122.64L464.52 166.32L139.8 166.32Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:258;--y:132.28;--f:18;color:#ffffff;font-weight:600;--ls:0.55">Low-Rank</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M139.8 166.32L464.52 166.32L464.52 302.64L139.8 302.64Z" fill="#eeeefc" fill-rule="evenodd"/></svg><p class="t" style="--x:153.46;--y:190.9;--f:15;color:#000000;--ls:1.09">- “낮은 계수(랭크)를 가진”의 의미</p><p class="t" style="--x:153.46;--y:216.72;--f:15;color:#000000;--ls:1.18">- 수학에서 행렬의 복잡도를 줄인 간단한 구조</p><p class="t" style="--x:153.46;--y:242.52;--f:15;color:#7677f5;--ls:1.1">- 원래 행렬을 더 작고 단순한 두 행렬로 나눈</p><p class="t" style="--x:167.38;--y:262.32;--f:15;color:#7677f5;--ls:1.11">구조를 의미함</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M495.48 123L820.2 123L820.2 166.2L495.48 166.2Z" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:606.46;--y:132.45;--f:18;color:#ffffff;font-weight:600;--ls:1.04">Adaptation</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M495.48 166.56L820.2 166.56L820.2 302.64L495.48 302.64Z" fill="#eeeefc" fill-rule="evenodd"/></svg><p class="t" style="--x:509.33;--y:200.9;--f:15;color:#000000;--ls:0.84">- “적응, 조정”의 의미</p><p class="t" style="--x:509.33;--y:226.73;--f:15;color:#000000;--ls:1.27">- 어떤 시스템이나 모델을 새로운 상황이나</p><p class="t" style="--x:523.25;--y:246.53;--f:15;color:#000000;--ls:1.13">작업에 맞게 조정하는 과정을 뜻함</p><p class="t" style="--x:351.5;--y:353.26;--f:20.04;color:#000000;font-weight:600;--ls:1.01">Low-Rank Adaptation이란</p><p class="t" style="--x:122.88;--y:383.26;--f:20.04;color:#000000;font-weight:600;--ls:1.42">“복잡한 시스템을 <span style="color:#7677f5">저차원의 간단한 구조를 활용해 효율적으로 조정하는 방식</span>”을 의미</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M465.6 334.74L472.8 334.74L472.8 323.04L487.2 323.04L487.2 334.74L494.4 334.74L480 346.44L465.6 334.74" fill="#7677f5" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-189"><div class="slide-no">SLIDE 189</div><div class="slide" style="background-image:url(../Img/img_877.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:0.94">경량 튜닝: LoRA</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_878.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:95.71;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.25">LoRA(Low-Rank Adaptation)의 작동 원리</p><img class="i" src="../Img/img_880.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.58;--y:145.89;--f:18;color:#000000;font-weight:600;--ls:1.08">기존 모델의 가중치(Weight)에 저랭크(Low-Rank) 행렬 A와 B를 추가</p><img class="i" src="../Img/img_883.png" style="--x:94.8;--y:151.92;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:187.63;--f:18;color:#000000;font-weight:600;--ls:0.93">학습은 오직 A, B 행렬만 수행 → 전체 파라미터의 0.1~1%만 업데이트</p><img class="i" src="../Img/img_883.png" style="--x:94.8;--y:193.68;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:217.78;--f:15;color:#000000;--ls:1.1">- 최소한의 파라미터 조정으로 전체 시스템의 출력을 효과적으로 조정하는 고효율 튜닝 방식</p><p class="t" style="--x:108.58;--y:243.58;--f:15;color:#000000;--ls:1.07">- ΔW라는 가중치 업데이트를 두 개의 저랭크 행렬 A와 B로 분해하여 학습</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M119.52 273.12L840.48 273.12L840.48 518.16L119.52 518.16Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/></svg><img class="i" src="../Img/img_951.jpg" style="--x:180.12;--y:285.84;--w:599.76;--h:193.92" alt=""><p class="t" style="--x:224.62;--y:488.06;--f:15;color:#000000;--ls:0.99">기존 가중치에 소규모로 학습된 조정값(=A×B)을 더해서 성능을 향상시키는 방식</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.2">기존 모델의 가중치(Weight)는 그대로 고정</p><img class="i" src="../Img/img_883.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-190"><div class="slide-no">SLIDE 190</div><div class="slide" style="background-image:url(../Img/img_877.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:0.94">경량 튜닝: LoRA</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_878.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:95.71;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.29">LoRA(Low-Rank Adaptation)의 비유</p><img class="i" src="../Img/img_880.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.41;--y:264.67;--f:15;color:#000000;--ls:1.11">- 하나의 큰 가구를 통째로 들여놓는 대신, </p><p class="t" style="--x:122.33;--y:284.47;--f:15;color:#000000;--ls:1.13">두 개의 작고 가벼운 부품으로 나눠 조립하면 공간도 절약되고, 이동·설치도 훨씬 간편함</p><p class="t" style="--x:108.41;--y:310.24;--f:15.02;color:#000000;--ls:1.02">- ΔW도 그대로 학습하지 않고 A와 B로 분해해 학습하면 훨씬 적은 파라미터로 같은 효과를 낼 수 있음</p><p class="t" style="--x:107.64;--y:168.36;--f:18;color:#000000;font-weight:600;--ls:1.17">LoRA는 건물 인<span style="font-weight:400">테</span>리어 변경시 전체 건물 구조(기존 가중치 W )는 건드리지 않고, </p><p class="t" style="--x:107.64;--y:191.5;--f:18.02;color:#000000;font-weight:600;--ls:1.24">두 개의 작은 부품(A와 B), 예를들어 조명과 커튼만 나누어 설치해</p><p class="t" style="--x:107.64;--y:215.3;--f:18;color:#000000;font-weight:600;--ls:1.38">전체 건물 분위기(모델 출력)를 효율적으로 바꾸는 방식</p><img class="i" src="../Img/img_883.png" style="--x:93.84;--y:173.76;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-191"><div class="slide-no">SLIDE 191</div><div class="slide" style="background-image:url(../Img/img_877.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:0.94">경량 튜닝: LoRA</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_878.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:95.71;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.27">LoRA(Low-Rank Adaptation) 산술식 구조</p><img class="i" src="../Img/img_880.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M231.24 118.56L698.76 118.56L698.76 389.52L231.24 389.52Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/></svg><img class="i" src="../Img/img_956.jpg" style="--x:239.76;--y:130.56;--w:450.48;--h:246.96" alt=""><p class="t" style="--x:106.15;--y:402.69;--f:18;color:#000000;font-weight:600;--ls:1.16">LoRA는 기본 모델의 큰 가중치 W<span style="--f:12">pt</span>전체는 그대로 두고, </p><p class="t" style="--x:106.15;--y:426.45;--f:18;color:#000000;font-weight:600;--ls:1.03">작은 저랭크 행렬 A, B만 학습해 파인튜닝(Fine-Tuning)을 수행하는 방법</p><img class="i" src="../Img/img_883.png" style="--x:92.4;--y:408.72;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:106.15;--y:457.41;--f:18;color:#000000;font-weight:600;--ls:0.91">W<span style="--f:12">ft </span>= W<span style="--f:12">pt </span>+AB 는 기본 모델의 가중치+ 작은 학습 파라미터인 저랭크 행렬인 AB만 업데이트해서</p><p class="t" style="--x:106.15;--y:481.17;--f:18;color:#000000;font-weight:600;--ls:1.34">효율적으로 모델을 학습하는 방법</p><img class="i" src="../Img/img_883.png" style="--x:92.4;--y:463.44;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session07_02.html"><small>← 이전</small>Session07 · 경량 튜닝 소개 - PEFT</a><a class="next" href="session07_99.html"><small>다음 →</small>Session07 · 퀴즈 · 학습 정리</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

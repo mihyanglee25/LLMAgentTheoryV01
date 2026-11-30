@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>프롬프트 엔지니어링 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session04 · 프롬프트 엔지니어링 이론</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a class="active" aria-current="page" href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 04 · SECTION 01</div>
+<h1>프롬프트 엔지니어링</h1>
+<p class="lead">Session04_프롬프트 엔지니어링 이론 · 원본 교안 Slide 95–97</p>
+<section class="slide-block" id="slide-95"><div class="slide-no">SLIDE 095</div><div class="slide" style="background-image:url(../Img/img_470.jpg)"><p class="t" style="--x:213.72;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:5.25">프롬프트 엔지니어링</p><p class="t" style="--x:421.2;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-3.11">01</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-96"><div class="slide-no">SLIDE 096</div><div class="slide" style="background-image:url(../Img/img_480.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.28">LLM과 프롬프트의 기본 개념</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_481.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.06">LLM을 똑똑하게 쓰는 방법: 프롬프트란 무엇인가?</p><img class="i" src="../Img/img_483.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M161.28 158.28L469.08 158.28L469.08 201.84L161.28 201.84Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:281.38;--y:167.85;--f:18;color:#ffffff;font-weight:600;--ls:1.34">프롬프트</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M161.28 201.84L469.08 201.84L469.08 264.48L161.28 264.48Z" fill="#eeeefc" fill-rule="evenodd"/></svg><p class="t" style="--x:203.28;--y:213.53;--f:15;color:#000000;--ls:0.84">사용자가 LLM에게 ‘무엇을, 어떻게’</p><p class="t" style="--x:232.44;--y:233.33;--f:15;color:#000000;--ls:1.18">물어볼지 정의하는 입력문</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M490.92 158.28L798.72 158.28L798.72 201.84L490.92 201.84Z" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:565.08;--y:167.85;--f:18;color:#ffffff;font-weight:600;--ls:1.53">프롬프트 엔지니어링</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M490.92 201.84L798.72 201.84L798.72 264.48L490.92 264.48Z" fill="#eeeefc" fill-rule="evenodd"/></svg><p class="t" style="--x:552.62;--y:213.53;--f:15;color:#000000;--ls:1.17">모델이 최적의 결과를 내도록</p><p class="t" style="--x:538.82;--y:239.33;--f:15;color:#000000;--ls:1.37">프롬프트를 구조화·설계하는 기술</p><p class="t" style="--x:108.58;--y:287.62;--f:15;color:#000000;--ls:0.98">- LLM의 응답 품질은 프롬프트의 구성과 표현 방식에 따라 크게 달라짐</p><p class="t" style="--x:108.58;--y:313.42;--f:15;color:#000000;--ls:1">- 단순한 질문보다 맥락, 역할, 의도 등을 명확히 제시할수록 더 정확한 결과를 얻을 수 있음</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.5">프롬프트 엔지니어링의 개념과 중요성</p><img class="i" src="../Img/img_485.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-97"><div class="slide-no">SLIDE 097</div><div class="slide" style="background-image:url(../Img/img_480.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:2">프롬프트 엔지니어링의 이해</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_481.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.57">프롬프트 엔지니어링의 역할과 가치</p><img class="i" src="../Img/img_483.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M266.34 252.58C266.34 249.58 268.78 247.14 271.78 247.14L688.34 247.14C691.34 247.14 693.78 249.58 693.78 252.58L693.78 274.34C693.78 277.34 691.34 279.78 688.34 279.78L271.78 279.78C268.78 279.78 266.34 277.34 266.34 274.34L266.34 252.58" fill="#ffffff" fill-rule="evenodd" stroke="#8678ff" stroke-width="2"/></svg><p class="t" style="--x:343.18;--y:254.47;--f:14.04;color:#000000;--ls:1.12">이탈리아 여행 계획을 세워주세요 (정보 부족)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M255.18 372.78C255.18 365.36 261.2 359.34 268.62 359.34L691.5 359.34C698.92 359.34 704.94 365.36 704.94 372.78L704.94 426.54C704.94 433.96 698.92 439.98 691.5 439.98L268.62 439.98C261.2 439.98 255.18 433.96 255.18 426.54L255.18 372.78" fill="#8678ff" fill-rule="evenodd" stroke="#7677f5" stroke-width="2"/></svg><p class="t" style="--x:281.42;--y:372.26;--f:14.04;color:#ffffff;--ls:0.93">7일간 이탈리아 여행 일정을 세워주세요. 방문 도시는 로마, 피렌체, </p><p class="t" style="--x:272.78;--y:390.74;--f:14.04;color:#ffffff;--ls:0.92">베니스이며, 역사적 장소 탐방과 현지 음식 체험을 원합니다. 일정은 표</p><p class="t" style="--x:367.1;--y:409.22;--f:14.04;color:#ffffff;--ls:1.18">형식으로 제공해주세요 (정보 구체화)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M473.16 342.84L476.58 342.84L476.58 289.2L483.42 289.2L483.42 342.84L486.84 342.84L480 349.68L473.16 342.84" fill="#000000" fill-rule="evenodd"/></svg><p class="t" style="--x:494.14;--y:306.41;--f:14.06;color:#000000;--ls:1.01">프롬프트 설계</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.02">프롬프트가 LLM의 성능을 좌우한다</p><img class="i" src="../Img/img_485.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:134.86;--f:15;color:#000000;--ls:1.18">- 동일한 질문이라도 프롬프트 구조에 따라 결과의 정확도와 깊이가 달라짐</p><p class="t" style="--x:108.58;--y:160.66;--f:15;color:#000000;--ls:1.14">- 명확한 역할 지정과 단계적 요청은 모델의 논리적 사고를 유도함</p><p class="t" style="--x:108.58;--y:186.48;--f:15;color:#000000;--ls:1.07">- 프롬프트는 단순한 지시문이 아니라, 모델의 ‘사고 과정’을 설계하는 도구임</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session04_00.html"><small>← 이전</small>Session04 · 세션 개요 · 학습 목표</a><a class="next" href="session04_02.html"><small>다음 →</small>Session04 · 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

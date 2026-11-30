@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>RAG의 정확도 평가 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session06 · RAG 성능 이해와 개선</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a class="active" aria-current="page" href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 06 · SECTION 01</div>
+<h1>RAG의 정확도 평가</h1>
+<p class="lead">Session06_RAG 성능 이해와 개선 · 원본 교안 Slide 153–158</p>
+<section class="slide-block" id="slide-153"><div class="slide-no">SLIDE 153</div><div class="slide" style="background-image:url(../Img/img_755.jpg)"><p class="t" style="--x:225.12;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:4.05">RAG의 정확도 평가</p><p class="t" style="--x:421.2;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-3.11">01</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-154"><div class="slide-no">SLIDE 154</div><div class="slide" style="background-image:url(../Img/img_768.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.57">RAG의 정확도 평가 개념</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_769.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.17">RAG의 정확도 평가</p><img class="i" src="../Img/img_771.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M610.74 122.7L877.86 122.7L877.86 405.54L610.74 405.54Z" fill="#ffffff" fill-rule="evenodd" stroke="#000000" stroke-width="1.5"/></svg><img class="i" src="../Img/img_773.png" style="--x:616.08;--y:126.96;--w:256.32;--h:271.44" alt=""><p class="t" style="--x:612.53;--y:410.71;--f:15;color:#000000;--ls:0.69">출처: https://deepeval.com</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:0.85">RAG Evaluation이란?</p><img class="i" src="../Img/img_774.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:134.86;--f:15;color:#000000;--ls:0.99">- RAG가 정확한 정보를 잘 찾고, 올바르게 답을 만드는지 확인하는 과정</p><p class="t" style="--x:108.58;--y:183.98;--f:15;color:#000000;--ls:1.04">- 검색 단계와 생성 단계를 별도 + 종합적으로 평가</p><p class="t" style="--x:108.58;--y:233.09;--f:15;color:#000000;--ls:0.99">- RAG 평가는 운영 중 매 응답을 검사하는 기능이 아니라, </p><p class="t" style="--x:122.5;--y:252.89;--f:15;color:#000000;--ls:1.21">검색단계와 생성단계의 성능을 별도로 측정하고</p><p class="t" style="--x:122.5;--y:272.69;--f:15;color:#000000;--ls:1.15">개선 방향을 정하기 위한 평가 체계</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-155"><div class="slide-no">SLIDE 155</div><div class="slide" style="background-image:url(../Img/img_768.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.57">RAG의 정확도 평가 개념</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_769.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.17">RAG의 정확도 평가</p><img class="i" src="../Img/img_771.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1">검색 단계 평가(Retrieval Evaluation)</p><img class="i" src="../Img/img_774.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M144.6 177.9C144.6 172.23 149.19 167.64 154.86 167.64L343.14 167.64C348.81 167.64 353.4 172.23 353.4 177.9L353.4 218.94C353.4 224.61 348.81 229.2 343.14 229.2L154.86 229.2C149.19 229.2 144.6 224.61 144.6 218.94L144.6 177.9" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:198.5;--y:174.98;--f:20.04;color:#ffffff;font-weight:600;--ls:1.58">문맥 포괄성</p><p class="t" style="--x:182.06;--y:203.46;--f:15.96;color:#ffffff;font-weight:600;--ls:0.93">(Context Recall) </p><p class="t" style="--x:368.42;--y:177.67;--f:15;color:#000000;--ls:1.27">검색문서에 정답에 필요한 내용이 얼마나 담겼는가</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M371.64 207.21L384.06 207.21L384.06 203.52L391.44 210.9L384.06 218.28L384.06 214.59L371.64 214.59L371.64 207.21" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:398.71;--y:201.07;--f:15;color:#000000;--ls:1.08">필요한 자료를 일부만 가져오면 낮은 점수</p><p class="t" style="--x:368.42;--y:271.01;--f:15;color:#000000;--ls:1.15">검색 결과 상위에 질문과 가장 관련된 문서가 얼마나</p><p class="t" style="--x:368.42;--y:289.01;--f:15;color:#000000;--ls:1.22">정확히 배치되었는지 평가하는 지표</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M371.64 319.17L384.06 319.17L384.06 315.48L391.44 322.86L384.06 330.24L384.06 326.55L371.64 326.55L371.64 319.17" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:398.71;--y:312.98;--f:15;color:#000000;--ls:1.2">정답에 필요한 문서가 검색 결과 상단에 위치할수록</p><p class="t" style="--x:398.71;--y:332.78;--f:15;color:#000000;--ls:1.12">문맥 정밀도는 높게 평가</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M144.6 398.1C144.6 392.43 149.19 387.84 154.86 387.84L343.14 387.84C348.81 387.84 353.4 392.43 353.4 398.1L353.4 439.14C353.4 444.81 348.81 449.4 343.14 449.4L154.86 449.4C149.19 449.4 144.6 444.81 144.6 439.14L144.6 398.1" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:198.38;--y:395.18;--f:20.04;color:#ffffff;font-weight:600;--ls:1.65">문맥 관련성</p><p class="t" style="--x:165.02;--y:423.66;--f:15.96;color:#ffffff;font-weight:600;--ls:0.87">(Context Relevancy)</p><p class="t" style="--x:368.42;--y:396.55;--f:15;color:#000000;--ls:1.12">검색 문서가 질문과 의미적으로 얼마나 맞는가</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M371.64 427.29L384.06 427.29L384.06 423.6L391.44 430.98L384.06 438.36L384.06 434.67L371.64 434.67L371.64 427.29" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:398.71;--y:421.13;--f:15;color:#000000;--ls:1.07">질문과 무관한 정보가 섞이면 낮은 점수</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M144.6 278.94C144.6 273.27 149.19 268.68 154.86 268.68L343.14 268.68C348.81 268.68 353.4 273.27 353.4 278.94L353.4 319.98C353.4 325.65 348.81 330.24 343.14 330.24L154.86 330.24C149.19 330.24 144.6 325.65 144.6 319.98L144.6 278.94" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:198.38;--y:275.98;--f:20.04;color:#ffffff;font-weight:600;--ls:1.63">문맥 정밀도</p><p class="t" style="--x:157.58;--y:304.46;--f:15.96;color:#ffffff;font-weight:600;--ls:0.79">(Contextual Precision)</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-156"><div class="slide-no">SLIDE 156</div><div class="slide" style="background-image:url(../Img/img_768.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.57">RAG의 정확도 평가 개념</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_769.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.17">RAG의 정확도 평가</p><img class="i" src="../Img/img_771.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M144.6 183.28C144.6 171.26 154.34 161.52 166.36 161.52L331.64 161.52C343.66 161.52 353.4 171.26 353.4 183.28L353.4 270.32C353.4 282.34 343.66 292.08 331.64 292.08L166.36 292.08C154.34 292.08 144.6 282.34 144.6 270.32L144.6 183.28" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:220.25;--y:202.73;--f:20.04;color:#ffffff;font-weight:600;--ls:1.87">사실성</p><p class="t" style="--x:193.49;--y:230.61;--f:15.96;color:#ffffff;font-weight:600;--ls:0.63">(Faithfulness) </p><p class="t" style="--x:465.82;--y:178.63;--f:15;color:#000000;--ls:1.2">생성된 답변이 문맥과 사실적으로 일치하는가</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M614.34 215.04L614.34 226.8L618.36 226.8L610.32 234.84L602.28 226.8L606.3 226.8L606.3 215.04L614.34 215.04" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:449.11;--y:253.48;--f:15.02;color:#000000;--ls:1.11">예) 문서에 없는 정보나 틀린 내용를 포함하면 감점</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.12">생성 단계 평가(Generation Evaluation)</p><img class="i" src="../Img/img_774.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M144.6 354.66C144.6 343.36 153.76 334.2 165.06 334.2L332.94 334.2C344.24 334.2 353.4 343.36 353.4 354.66L353.4 473.83C353.4 485.12 344.24 494.28 332.94 494.28L165.06 494.28C153.76 494.28 144.6 485.12 144.6 473.83L144.6 354.66" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:198.38;--y:390.22;--f:20.04;color:#ffffff;font-weight:600;--ls:1.65">답변 관련성</p><p class="t" style="--x:167.78;--y:418.1;--f:15.96;color:#ffffff;font-weight:600;--ls:0.78">(Answer Relevancy) </p><p class="t" style="--x:477.6;--y:344.28;--f:15;color:#000000;--ls:1.19">생성된 답변이 질문 의도에 얼마나 맞는가</p><p class="t" style="--x:447.67;--y:419.16;--f:15;color:#000000;--ls:0.93">예) 질문이 “GPT가 오류를 만드는 이유는 무엇인가?”인데, </p><p class="t" style="--x:474.46;--y:441.45;--f:15;color:#000000;--ls:0.9">답변이 “GPT는 언어 모델입니다.”라고 하면</p><p class="t" style="--x:474.46;--y:463.77;--f:15;color:#000000;--ls:1.02">‘이유’를 묻는 질문 의도와 맞지 않아 관련성이 낮음</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M614.34 380.64L614.34 392.4L618.36 392.4L610.32 400.44L602.28 392.4L606.3 392.4L606.3 380.64L614.34 380.64" fill="#8678ff" fill-rule="evenodd"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-157"><div class="slide-no">SLIDE 157</div><div class="slide" style="background-image:url(../Img/img_768.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.57">RAG의 정확도 평가 개념</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_769.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.17">RAG의 정확도 평가</p><img class="i" src="../Img/img_771.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:0.9">종합 평가(End-to-End Evaluation)</p><img class="i" src="../Img/img_774.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:134.86;--f:15;color:#000000;--ls:1.09">- 검색과 생성 과정을 따로 보지 않고, 최종 질문 후 검색 생성 결과까지 전체 흐름이 제대로 작동했는지</p><p class="t" style="--x:122.5;--y:154.66;--f:15;color:#000000;--ls:1.13">종합적으로 평가하는 방식</p><p class="t" style="--x:108.58;--y:180.48;--f:15;color:#000000;--ls:1.08">- 사용자의 질문 의도, 검색된 문서의 적합성, 생성된 답변의 정확성과 활용 여부를 함께 검증</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M146.51 215.91L368.16 215.91L368.16 248.85L146.51 248.85Z" fill="#8678ff" fill-rule="evenodd"/><path d="M368.16 215.91L813.49 215.91L813.49 248.85L368.16 248.85Z" fill="#8678ff" fill-rule="evenodd"/><path d="M368.16 215.41L368.16 356.53" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M146.01 248.85L813.99 248.85" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M146.01 282.14L813.99 282.14" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M146.01 315.43L813.99 315.43" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M146.01 335.73L813.99 335.73" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M146.51 215.41L146.51 356.53" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M813.49 215.41L813.49 356.53" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M146.01 215.91L813.99 215.91" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M146.01 356.03L813.99 356.03" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></svg><p class="t" style="--x:220.39;--y:220.22;--f:18;color:#ffffff;font-weight:600;--ls:1.48">평가 지표</p><p class="t" style="--x:573.7;--y:220.22;--f:18;color:#ffffff;font-weight:600;--ls:1.63">의미</p><p class="t" style="--x:189.77;--y:256.15;--f:15;color:#000000;--ls:0.86">관련성 (Relevance)</p><p class="t" style="--x:425.76;--y:256.15;--f:15;color:#000000;--ls:1.13">최종 답변이 질문 의도에 얼마나 정확히 맞는지 평가</p><p class="t" style="--x:182.69;--y:289.44;--f:15;color:#000000;--ls:0.83">정확성 (Correctness)</p><p class="t" style="--x:418.68;--y:289.44;--f:15;color:#000000;--ls:1.13">답변 내용이 사실 기반이며 오류나 환각이 없는지 확인</p><p class="t" style="--x:168.65;--y:316.25;--f:15;color:#000000;--ls:0.64">근거 일치성 (Faithfulness)</p><p class="t" style="--x:436.32;--y:316.25;--f:15;color:#000000;--ls:1.24">답변이 검색된 문서에 기반해 생성되었는지 검증</p><p class="t" style="--x:175.49;--y:336.55;--f:15;color:#000000;--ls:0.79">완전성 (Completeness)</p><p class="t" style="--x:420.72;--y:336.55;--f:15;color:#000000;--ls:1.16">답변이 필요한 중요한 정보를 빠뜨리지 않았는지 평가</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-158"><div class="slide-no">SLIDE 158</div><div class="slide" style="background-image:url(../Img/img_768.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.57">RAG의 정확도 평가 개념</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_769.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.17">RAG의 정확도 평가</p><img class="i" src="../Img/img_771.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M102.84 191.52L345.48 191.52L345.48 235.08L102.84 235.08Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:187.08;--y:201.12;--f:18;color:#ffffff;font-weight:600;--ls:1.52">검색 단계</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M102.84 235.08L345.48 235.08L345.48 348.48L102.84 348.48Z" fill="#eeeefc" fill-rule="evenodd"/></svg><p class="t" style="--x:159.86;--y:272.18;--f:15;color:#000000;--ls:1.09">정보 탐색 성능 평가</p><p class="t" style="--x:130.82;--y:291.98;--f:15;color:#000000;--ls:0.68">(Context Recall / Context </p><p class="t" style="--x:114.14;--y:311.78;--f:15;color:#000000;--ls:0.61">Precision / <span style="--f:14.04;font-weight:600">Context Relevancy)</span></p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M358.68 191.52L601.32 191.52L601.32 235.08L358.68 235.08Z" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:442.99;--y:201.12;--f:18;color:#ffffff;font-weight:600;--ls:1.52">생성 단계</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M358.68 235.08L601.32 235.08L601.32 348.48L358.68 348.48Z" fill="#f0e9fb" fill-rule="evenodd"/></svg><p class="t" style="--x:431.74;--y:272.18;--f:15;color:#000000;--ls:1.09">답변 품질 평가</p><p class="t" style="--x:369.7;--y:291.98;--f:15;color:#000000;--ls:0.6">(Faithfulness / Relevance 중심)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M614.52 191.52L857.16 191.52L857.16 235.08L614.52 235.08Z" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:699.26;--y:201.12;--f:18;color:#ffffff;font-weight:600;--ls:1.41">종합 평가</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M614.52 235.08L857.16 235.08L857.16 348.48L614.52 348.48Z" fill="#faf0f8" fill-rule="evenodd"/></svg><p class="t" style="--x:676.03;--y:272.18;--f:15;color:#000000;--ls:1.37">전체 파이프라인의</p><p class="t" style="--x:648.19;--y:291.98;--f:15;color:#000000;--ls:1.53">의미적·사실적 정확성 확인</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session06_00.html"><small>← 이전</small>Session06 · 세션 개요 · 학습 목표</a><a class="next" href="session06_02.html"><small>다음 →</small>Session06 · RAG 성능 향상 방법</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

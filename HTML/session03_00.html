@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>세션 개요 · 학습 목표 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session03 · LLM 핵심 용어와 개념</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a class="active" aria-current="page" href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 03 · OVERVIEW</div>
+<h1>Session03. LLM 핵심 용어와 개념</h1>
+<p class="lead">Session03_LLM 핵심 용어와 개념 · 원본 교안 Slide 61–64</p>
+<h2>이 세션의 학습 항목</h2><div class="grid">
+<a class="card" href="session03_01.html"><b>03-01</b>토큰(Token)과 토큰화</a>
+<a class="card" href="session03_02.html"><b>03-02</b>임베딩(Embedding)과 의미 공간</a>
+<a class="card" href="session03_03.html"><b>03-03</b>컨텍스트 윈도우(Context Window)</a>
+<a class="card" href="session03_04.html"><b>03-04</b>LLM 출력 제어 파라미터</a>
+<a class="card" href="session03_99.html"><b>퀴즈 · 학습 정리</b>OX 퀴즈와 세션 요약</a>
+</div><h2>원본 교안</h2>
+<section class="slide-block" id="slide-61"><div class="slide-no">SLIDE 061</div><div class="slide" style="background-image:url(../Img/img_314.jpg)"><p class="t" style="--x:367.7;--y:396.45;--f:24;color:#ffffff;--ls:1.17">LLM 핵심 용어와 개념</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M326.04 391.56L635.04 391.56" fill="none" stroke="#ffffff" stroke-width="0.75"/><path d="M326.04 429.48L635.04 429.48" fill="none" stroke="#ffffff" stroke-width="0.75"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-62"><div class="slide-no">SLIDE 062</div><div class="slide" style="background-image:url(../Img/img_327.jpg)"><p class="t" style="--x:324.38;--y:111.26;--f:21.96;color:#7299ff;font-weight:600">1</p><p class="t" style="--x:371.66;--y:108.91;--f:24.02;color:#ffffff;--ls:1.3">토큰(Token)과 토큰화</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 130.68L341.28 133.87" fill="none" stroke="#7098fe" stroke-width="0.5"/></svg><p class="t" style="--x:324.38;--y:160.51;--f:21.98;color:#7299ff;font-weight:600">2</p><p class="t" style="--x:371.66;--y:158.23;--f:24;color:#ffffff;--ls:1.51">임베딩(Embedding)과 의미 공간</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 179.4L341.28 182.59" fill="none" stroke="#7098fe" stroke-width="0.5"/></svg><p class="t" style="--x:324.38;--y:209.83;--f:21.96;color:#7299ff;font-weight:600">3</p><p class="t" style="--x:371.66;--y:207.5;--f:24;color:#ffffff;--ls:1.16">컨텍스트 윈도우(Context Window)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 227.76L341.28 230.95" fill="none" stroke="#7098fe" stroke-width="0.5"/></svg><p class="t" style="--x:324.38;--y:259.1;--f:21.96;color:#7299ff;font-weight:600">4</p><p class="t" style="--x:371.66;--y:256.77;--f:24;color:#ffffff;--ls:1.25">LLM 출력 제어 파라미터</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M343.51 277.08L341.28 280.27" fill="none" stroke="#7098fe" stroke-width="0.5"/></svg><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-63"><div class="slide-no">SLIDE 063</div><div class="slide" style="background-image:url(../Img/img_334.jpg)"><p class="t" style="--x:310.82;--y:191.74;--f:20.04;color:#ffffff;--ls:1.29">토큰과 토큰화, 임베딩, 컨텍스트 윈도우의 개념을 정의할 수 있다.</p><p class="t" style="--x:276.7;--y:188.83;--f:21.98;color:#7098fe;font-weight:600">1</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.48 201.9C264.48 192.52 272.08 184.92 281.46 184.92C290.84 184.92 298.44 192.52 298.44 201.9C298.44 211.28 290.84 218.88 281.46 218.88C272.08 218.88 264.48 211.28 264.48 201.9" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:310.82;--y:231.29;--f:20.04;color:#ffffff;--ls:1.32">LLM이 결과를 출력하는 과정에서 임베딩과 컨텍스트 윈도우의 역할을</p><p class="t" style="--x:310.82;--y:255.29;--f:20.04;color:#ffffff;--ls:1.26">설명할 수 있다. </p><p class="t" style="--x:275.45;--y:234.26;--f:21.96;color:#7098fe;font-weight:600">2</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.48 247.26C264.48 237.88 272.08 230.28 281.46 230.28C290.84 230.28 298.44 237.88 298.44 247.26C298.44 256.64 290.84 264.24 281.46 264.24C272.08 264.24 264.48 256.64 264.48 247.26" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:275.45;--y:300.23;--f:21.96;color:#7098fe;font-weight:600">3</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.48 314.1C264.48 304.72 272.08 297.12 281.46 297.12C290.84 297.12 298.44 304.72 298.44 314.1C298.44 323.48 290.84 331.08 281.46 331.08C272.08 331.08 264.48 323.48 264.48 314.1" fill="none" stroke="#7098fe" stroke-width="0.75"/></svg><p class="t" style="--x:310.82;--y:296.09;--f:20.04;color:#ffffff;--ls:1.26">파라미터 설정을 조정하여 LLM의 출력 변화를 예측하고</p><p class="t" style="--x:310.82;--y:320.09;--f:20.04;color:#ffffff;--ls:1.35">제어할 수 있다.</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-64"><div class="slide-no">SLIDE 064</div><div class="slide" style="background-image:url(../Img/img_337.png)"><img class="i" src="../Img/img_338.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.25">LLM의 개념 이해</p><img class="i" src="../Img/img_340.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.12">LLM이 텍스트를 처리하고 답변을 생성하는 과정</p><img class="i" src="../Img/img_342.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M77.24 235.31L129.27 235.31L129.27 257.58L77.24 257.58Z" fill="#8678ff" fill-rule="evenodd"/><path d="M129.27 235.31L370.63 235.31L370.63 257.58L129.27 257.58Z" fill="#8678ff" fill-rule="evenodd"/><path d="M370.64 235.31L656.19 235.31L656.19 257.58L370.64 257.58Z" fill="#8678ff" fill-rule="evenodd"/><path d="M656.18 235.31L901.63 235.31L901.63 257.58L656.18 257.58Z" fill="#8678ff" fill-rule="evenodd"/><path d="M129.27 234.8L129.27 506.51" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M370.64 234.8L370.64 506.51" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M656.18 234.8L656.18 506.51" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.74 257.58L902.14 257.58" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.74 298.98L902.14 298.98" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.74 340.39L902.14 340.39" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.74 381.79L902.14 381.79" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.74 423.2L902.14 423.2" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.74 464.6L902.14 464.6" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M77.24 234.8L77.24 506.51" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M901.64 234.8L901.64 506.51" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.74 235.3L902.14 235.3" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M76.74 506.01L902.14 506.01" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></svg><p class="t" style="--x:87.91;--y:235.48;--f:15.96;color:#ffffff;font-weight:600;--ls:1.56">단계</p><p class="t" style="--x:234.74;--y:235.48;--f:15.96;color:#ffffff;font-weight:600;--ls:1.42">용어</p><p class="t" style="--x:480.6;--y:235.48;--f:15.96;color:#ffffff;font-weight:600;--ls:1.34">핵심 정의</p><p class="t" style="--x:728.64;--y:235.48;--f:15.96;color:#ffffff;font-weight:600;--ls:1.3">모델 내부 처리</p><p class="t" style="--x:100.15;--y:269.52;--f:14.04;color:#000000">1</p><p class="t" style="--x:211.7;--y:269.52;--f:14.04;color:#000000;--ls:0.73">입력 (Input)</p><p class="t" style="--x:427.32;--y:269.52;--f:14.04;color:#000000;--ls:1.07">사용자가 입력한 자연어 문장</p><p class="t" style="--x:728.28;--y:269.52;--f:14.04;color:#000000;--ls:1.03">텍스트 수신 단계</p><p class="t" style="--x:99.07;--y:310.94;--f:14.04;color:#000000">2</p><p class="t" style="--x:179.88;--y:310.94;--f:14.04;color:#000000;--ls:0.55">토큰화 (Tokenization)</p><p class="t" style="--x:421.92;--y:310.94;--f:14.04;color:#000000;--ls:1.01">문장을 의미 단위(토큰)로 분리</p><p class="t" style="--x:668.5;--y:310.94;--f:14.04;color:#000000;--ls:0.78">텍스트 → 토큰 → 토큰 ID(숫자) 변환</p><p class="t" style="--x:99.19;--y:352.34;--f:14.04;color:#000000">3</p><p class="t" style="--x:183.6;--y:352.34;--f:14.04;color:#000000;--ls:0.79">임베딩 (Embedding)</p><p class="t" style="--x:426;--y:352.34;--f:14.04;color:#000000;--ls:0.95">토큰을 의미 기반 벡터로 변환</p><p class="t" style="--x:665.98;--y:352.34;--f:14.04;color:#000000;--ls:1.31">임베딩 공간에서 의미·문맥 관계 계산</p><p class="t" style="--x:98.71;--y:393.77;--f:14.04;color:#000000">4</p><p class="t" style="--x:138.96;--y:393.77;--f:14.04;color:#000000;--ls:0.64">컨텍스트 윈도우 (Context Window)</p><p class="t" style="--x:377.02;--y:393.77;--f:14.04;color:#000000;--ls:1.19">모델이 한 번에 기억·처리 가능한 텍스트 범위</p><p class="t" style="--x:685.42;--y:384.53;--f:14.04;color:#000000;--ls:0.88">입력, 이전 대화, 시스템 메시지, </p><p class="t" style="--x:720;--y:403.01;--f:14.04;color:#000000;--ls:0.93">모델 출력 일부 포함</p><p class="t" style="--x:99.07;--y:435.17;--f:14.04;color:#000000">5</p><p class="t" style="--x:169.44;--y:425.93;--f:14.04;color:#000000;--ls:1.13">출력 생성 &amp; 파라미터 제어</p><p class="t" style="--x:157.32;--y:444.38;--f:14.06;color:#000000;--ls:0.72">(Generation &amp; Parameters)</p><p class="t" style="--x:393.22;--y:435.17;--f:14.04;color:#000000;--ls:0.94">확률 기반 다음 토큰 생성 및 스타일 제어</p><p class="t" style="--x:686.26;--y:425.93;--f:14.04;color:#000000;--ls:0.28">Temperature, Top-P, Top-K, </p><p class="t" style="--x:687.7;--y:444.38;--f:14.06;color:#000000;--ls:0.34">Penalty, Max Tokens 등 적용</p><p class="t" style="--x:99.07;--y:476.59;--f:14.04;color:#000000">6</p><p class="t" style="--x:181.34;--y:476.59;--f:14.04;color:#000000;--ls:0.64">최종 출력 (Response)</p><p class="t" style="--x:462.6;--y:476.59;--f:14.04;color:#000000;--ls:1.07">생성된 답변 완성</p><p class="t" style="--x:715.06;--y:467.35;--f:14.04;color:#000000;--ls:1.05">모델이 선택한 토큰을</p><p class="t" style="--x:715.18;--y:485.83;--f:14.04;color:#000000;--ls:1.03">자연어 문장으로 반환</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M77.28 118.7C77.28 114.78 80.46 111.6 84.38 111.6L171.34 111.6C175.26 111.6 178.44 114.78 178.44 118.7L178.44 147.1C178.44 151.02 175.26 154.2 171.34 154.2L84.38 154.2C80.46 154.2 77.28 151.02 77.28 147.1L77.28 118.7" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:113.45;--y:113.42;--f:15;color:#ffffff;--ls:1.41">입력</p><p class="t" style="--x:103.13;--y:133.25;--f:15;color:#ffffff;--ls:0.72">(Input)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M206.76 118.7C206.76 114.78 209.94 111.6 213.86 111.6L349.54 111.6C353.46 111.6 356.64 114.78 356.64 118.7L356.64 147.1C356.64 151.02 353.46 154.2 349.54 154.2L213.86 154.2C209.94 154.2 206.76 151.02 206.76 147.1L206.76 118.7" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:260.21;--y:113.33;--f:15;color:#ffffff;--ls:1.38">토큰화</p><p class="t" style="--x:230.09;--y:133.13;--f:15;color:#ffffff;--ls:0.48">(Tokenization)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M563.88 118.7C563.88 114.78 567.06 111.6 570.98 111.6L707.62 111.6C711.54 111.6 714.72 114.78 714.72 118.7L714.72 147.1C714.72 151.02 711.54 154.2 707.62 154.2L570.98 154.2C567.06 154.2 563.88 151.02 563.88 147.1L563.88 118.7" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:587.59;--y:113.33;--f:15;color:#ffffff;--ls:1.13">컨텍스트 윈도우</p><p class="t" style="--x:574.15;--y:133.13;--f:15;color:#ffffff;--ls:0.53">(Context Window)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M187.68 129.72L197.52 135.42L187.68 141.12L187.68 129.72" fill="#8678ff" fill-rule="evenodd"/><path d="M365.88 129.72L375.72 135.42L365.88 141.12L365.88 129.72" fill="#8678ff" fill-rule="evenodd"/><path d="M544.92 129.72L554.76 135.42L544.92 141.12L544.92 129.72" fill="#8678ff" fill-rule="evenodd"/><path d="M384.96 118.7C384.96 114.78 388.14 111.6 392.06 111.6L528.58 111.6C532.5 111.6 535.68 114.78 535.68 118.7L535.68 147.1C535.68 151.02 532.5 154.2 528.58 154.2L392.06 154.2C388.14 154.2 384.96 151.02 384.96 147.1L384.96 118.7" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:438.46;--y:113.33;--f:15;color:#ffffff;--ls:1.58">임베딩</p><p class="t" style="--x:412.87;--y:133.13;--f:15;color:#ffffff;--ls:0.78">(Embedding)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M736.2 115.46C736.2 111.54 739.38 108.36 743.3 108.36L819.22 108.36C823.14 108.36 826.32 111.54 826.32 115.46L826.32 143.86C826.32 147.78 823.14 150.96 819.22 150.96L743.3 150.96C739.38 150.96 736.2 147.78 736.2 143.86L736.2 115.46" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:752.54;--y:120.07;--f:15;color:#ffffff;--ls:1.42">출력생성</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M717.12 126.48L726.96 132.18L717.12 137.88L717.12 126.48" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:108.58;--y:174.55;--f:18;color:#000000;font-weight:600;--ls:1.23">LLM은 입력 문장을 토큰화하고, 이를 임베딩으로 의미화한 뒤 컨텍스트 범위 내에서</p><p class="t" style="--x:108.58;--y:198.29;--f:18.02;color:#000000;font-weight:600;--ls:1.46">추론하며 생성 파라미터에 따라 답변을 출력한다</p><img class="i" src="../Img/img_344.png" style="--x:94.8;--y:180.6;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session02_99.html"><small>← 이전</small>Session02 · 퀴즈 · 학습 정리</a><a class="next" href="session03_01.html"><small>다음 →</small>Session03 · 토큰(Token)과 토큰화</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

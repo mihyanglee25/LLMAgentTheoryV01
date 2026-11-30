@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>MCP의 작동 원리 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session09 · MCP와 A2A 이론 이해하기</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a class="active" aria-current="page" href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 09 · SECTION 02</div>
+<h1>MCP의 작동 원리</h1>
+<p class="lead">Session09_MCP와 A2A 이론 이해하기 · 원본 교안 Slide 229–233</p>
+<section class="slide-block" id="slide-229"><div class="slide-no">SLIDE 229</div><div class="slide" style="background-image:url(../Img/img_1123.jpg)"><p class="t" style="--x:250.8;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:3.69">MCP의 작동 원리</p><p class="t" style="--x:412.56;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-1.4">02</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-230"><div class="slide-no">SLIDE 230</div><div class="slide" style="background-image:url(../Img/img_1136.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.44">MCP와 기존 방식 비교</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_1137.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.9">MCP vs 기존 LLM</p><img class="i" src="../Img/img_1139.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M154.56 320.4L449.76 320.4L449.76 364.2L154.56 364.2Z" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:265.61;--y:330.19;--f:18;color:#ffffff;font-weight:600;--ls:1.35">기존 방식</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M154.56 364.2L449.76 364.2L449.76 412.2L154.56 412.2Z" fill="#eeeefc" fill-rule="evenodd"/></svg><p class="t" style="--x:177.53;--y:378.6;--f:15;color:#000000;--ls:1.02">AI 시스템마다 각 도구마다 별도로 연결</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M510.24 320.28L805.44 320.28L805.44 364.08L510.24 364.08Z" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:637.18;--y:330;--f:18;color:#ffffff;font-weight:600;--ls:0.53">MCP</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M510.24 364.44L805.44 364.44L805.44 412.32L510.24 412.32Z" fill="#f0e9fb" fill-rule="evenodd"/></svg><p class="t" style="--x:554.33;--y:367.8;--f:15;color:#000000;--ls:0.96">MCP를 통해 외부 시스템 연계를</p><p class="t" style="--x:573.89;--y:387.6;--f:15;color:#000000;--ls:1.29">표준화·통합할 수 있게 됨.</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M468 352.44L492 366.3L468 380.16L468 352.44" fill="#000000" fill-rule="evenodd"/><path d="M83.93 142.3L236.04 142.3L236.04 173.62L83.93 173.62Z" fill="#8678ff" fill-rule="evenodd"/><path d="M236.04 142.3L571.91 142.3L571.91 173.62L236.04 173.62Z" fill="#8678ff" fill-rule="evenodd"/><path d="M571.91 142.3L876.07 142.3L876.07 173.62L571.91 173.62Z" fill="#8678ff" fill-rule="evenodd"/><path d="M236.04 141.8L236.04 286.82" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M571.91 141.8L571.91 286.82" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M83.43 173.62L876.57 173.62" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M83.43 211.19L876.57 211.19" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M83.43 248.76L876.57 248.76" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M83.93 141.8L83.93 286.82" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M876.07 141.8L876.07 286.82" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M83.43 142.3L876.57 142.3" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/><path d="M83.43 286.32L876.57 286.32" fill="none" stroke="#000000" stroke-width="1" stroke-linejoin="round"/></svg><p class="t" style="--x:143.16;--y:146.06;--f:18;color:#ffffff;font-weight:600;--ls:1.33">구분</p><p class="t" style="--x:367.42;--y:146.06;--f:18;color:#ffffff;font-weight:600;--ls:1.35">기존 방식</p><p class="t" style="--x:673.27;--y:146.06;--f:18;color:#ffffff;font-weight:600;--ls:0.84">MCP 적용 후</p><p class="t" style="--x:129.1;--y:182.85;--f:15.02;color:#000000;--ls:1.19">문제 정의</p><p class="t" style="--x:248.59;--y:182.85;--f:15.02;color:#000000;--ls:1.04">AI 시스템이 외부 시스템과 직접 연계하기 어려움</p><p class="t" style="--x:613.75;--y:182.85;--f:15.02;color:#000000;--ls:0.91">MCP가 외부 시스템 접근을 표준화</p><p class="t" style="--x:116.04;--y:220.46;--f:15;color:#000000;--ls:0.66">API 연결 방식</p><p class="t" style="--x:300.94;--y:220.46;--f:15;color:#000000;--ls:1.04">각 도구마다 별도 연결 코드 필요</p><p class="t" style="--x:605.83;--y:220.46;--f:15;color:#000000;--ls:1.03">MCP 서버가 일관된 인터페이스 제공</p><p class="t" style="--x:106.18;--y:258.05;--f:15;color:#000000;--ls:1.49">확장성/유지보수</p><p class="t" style="--x:314.98;--y:258.05;--f:15;color:#000000;--ls:1.04">도구 추가 시 매번 수정 필요</p><p class="t" style="--x:611.35;--y:258.05;--f:15;color:#000000;--ls:0.94">MCP를 통해 중앙 집중형 관리 가능</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-231"><div class="slide-no">SLIDE 231</div><div class="slide" style="background-image:url(../Img/img_1136.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.39">MCP의 역할 및 기능</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_1137.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.1">사용자의 요청 : “오늘 날씨 보고 일정 조정해줘”</p><img class="i" src="../Img/img_1139.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:217.42;--y:336.7;--f:15;color:#000000;--ls:1.1">- ‘날씨 정보를 조회할 수 있는</p><p class="t" style="--x:231.34;--y:356.5;--f:15;color:#000000;--ls:0.85">MCP(Server)’에 요청 전달</p><p class="t" style="--x:647.06;--y:198.62;--f:14.04;color:#ffffff;font-weight:600;--ls:0.7">MCP 서버</p><p class="t" style="--x:647.06;--y:218.78;--f:14.04;color:#ffffff;font-weight:600">→ LLM</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M113.4 213.66C113.4 177.51 142.71 148.2 178.86 148.2C215.01 148.2 244.32 177.51 244.32 213.66C244.32 249.81 215.01 279.12 178.86 279.12C142.71 279.12 113.4 249.81 113.4 213.66" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:162.12;--y:203.06;--f:18;color:#ffffff;font-weight:600;--ls:-0.58">LLM</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M401.4 213.66C401.4 177.51 430.71 148.2 466.86 148.2C503.01 148.2 532.32 177.51 532.32 213.66C532.32 249.81 503.01 279.12 466.86 279.12C430.71 279.12 401.4 249.81 401.4 213.66" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:426.74;--y:203.06;--f:18;color:#ffffff;font-weight:600;--ls:0.89">MCP 서버</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M689.4 213.66C689.4 177.51 718.71 148.2 754.86 148.2C791.01 148.2 820.32 177.51 820.32 213.66C820.32 249.81 791.01 279.12 754.86 279.12C718.71 279.12 689.4 249.81 689.4 213.66" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:709.63;--y:190.1;--f:18;color:#ffffff;font-weight:600;--ls:1.43">외부 시스템</p><p class="t" style="--x:732.19;--y:216.02;--f:18;color:#ffffff;font-weight:600;--ls:0.75">(API)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M264.78 212.91L376.14 212.91L376.14 214.41L264.78 214.41ZM375.14 210.66L381.14 213.66L375.14 216.66L375.14 210.66" fill="#8678ff"/></svg><p class="t" style="--x:310.39;--y:303.48;--f:18.02;color:#000000;font-weight:600">①</p><p class="t" style="--x:603.19;--y:307.53;--f:18;color:#000000;font-weight:600">②</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M320.94 229.86L320.94 301.12" fill="none" stroke="#8678ff" stroke-width="1.5" stroke-dasharray="6 4.5"/><path d="M554.34 201.63L665.7 201.63L665.7 203.13L554.34 203.13ZM664.7 199.38L670.7 202.38L664.7 205.38L664.7 199.38" fill="#8678ff"/><path d="M559.34 224.31L670.7 224.31L670.7 225.81L559.34 225.81ZM560.34 222.06L554.34 225.06L560.34 228.06L560.34 222.06" fill="#8678ff"/><path d="M612.54 229.86L612.54 301.12" fill="none" stroke="#8678ff" stroke-width="1.5" stroke-dasharray="6 4.5"/></svg><p class="t" style="--x:487.25;--y:336.7;--f:15;color:#000000;--ls:0.78">- 날씨 API, 일정 앱 API에 각각 접근</p><p class="t" style="--x:487.25;--y:362.5;--f:15;color:#000000;--ls:1.61">- 필요한 데이터 수집·처리</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-232"><div class="slide-no">SLIDE 232</div><div class="slide" style="background-image:url(../Img/img_1136.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.39">MCP의 역할 및 기능</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_1137.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.1">사용자의 요청 : “오늘 날씨 보고 일정 조정해줘”</p><img class="i" src="../Img/img_1139.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:264.84;--y:336.7;--f:15;color:#000000;--ls:1.26">- 처리 결과 반환</p><p class="t" style="--x:647.06;--y:198.62;--f:14.04;color:#ffffff;font-weight:600;--ls:0.7">MCP 서버</p><p class="t" style="--x:647.06;--y:218.78;--f:14.04;color:#ffffff;font-weight:600">→ LLM</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M113.4 213.66C113.4 177.51 142.71 148.2 178.86 148.2C215.01 148.2 244.32 177.51 244.32 213.66C244.32 249.81 215.01 279.12 178.86 279.12C142.71 279.12 113.4 249.81 113.4 213.66" fill="#8678ff" fill-rule="evenodd"/></svg><p class="t" style="--x:162.12;--y:203.06;--f:18;color:#ffffff;font-weight:600;--ls:-0.58">LLM</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M401.4 213.66C401.4 177.51 430.71 148.2 466.86 148.2C503.01 148.2 532.32 177.51 532.32 213.66C532.32 249.81 503.01 279.12 466.86 279.12C430.71 279.12 401.4 249.81 401.4 213.66" fill="#604fff" fill-rule="evenodd"/></svg><p class="t" style="--x:426.74;--y:203.06;--f:18;color:#ffffff;font-weight:600;--ls:0.89">MCP 서버</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M689.4 213.66C689.4 177.51 718.71 148.2 754.86 148.2C791.01 148.2 820.32 177.51 820.32 213.66C820.32 249.81 791.01 279.12 754.86 279.12C718.71 279.12 689.4 249.81 689.4 213.66" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:709.63;--y:190.1;--f:18;color:#ffffff;font-weight:600;--ls:1.43">외부 시스템</p><p class="t" style="--x:732.19;--y:216.02;--f:18;color:#ffffff;font-weight:600;--ls:0.75">(API)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M269.78 212.91L381.14 212.91L381.14 214.41L269.78 214.41ZM270.78 210.66L264.78 213.66L270.78 216.66L270.78 210.66" fill="#8678ff"/></svg><p class="t" style="--x:311.21;--y:303.48;--f:18.02;color:#000000;font-weight:600">③</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M320.94 229.86L320.94 301.12" fill="none" stroke="#8678ff" stroke-width="1.5" stroke-dasharray="6 4.5"/></svg><p class="t" style="--x:106.8;--y:374.54;--f:18;color:#000000;font-weight:600;--ls:1.13">LLM / MCP 서버 / 외부 시스템은 독립된 객체로 존재</p><img class="i" src="../Img/img_1141.png" style="--x:93;--y:380.52;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:106.8;--y:414.31;--f:18;color:#000000;font-weight:600;--ls:1.39">MCP는 객체 간 표준화된 통신·호출을 담당하는 중계 역할</p><img class="i" src="../Img/img_1141.png" style="--x:93;--y:420.24;--w:9.96;--h:11.4" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-233"><div class="slide-no">SLIDE 233</div><div class="slide" style="background-image:url(../Img/img_1136.png)"><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.39">MCP의 역할 및 기능</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_1137.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.18">MCP의 작동원리 정리</p><img class="i" src="../Img/img_1139.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M88.74 205.78C88.74 202.51 91.39 199.86 94.66 199.86L411.5 199.86C414.77 199.86 417.42 202.51 417.42 205.78L417.42 229.46C417.42 232.73 414.77 235.38 411.5 235.38L94.66 235.38C91.39 235.38 88.74 232.73 88.74 229.46L88.74 205.78" fill="none" stroke="#7677f5" stroke-width="1.5"/></svg><p class="t" style="--x:115.27;--y:208.06;--f:15;color:#000000;--ls:0.96">사용자가 “오늘 서울 날씨 알려줘”라고 요청</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M88.74 396.22C88.74 392.95 91.39 390.3 94.66 390.3L411.5 390.3C414.77 390.3 417.42 392.95 417.42 396.22L417.42 419.9C417.42 423.17 414.77 425.82 411.5 425.82L94.66 425.82C91.39 425.82 88.74 423.17 88.74 419.9L88.74 396.22" fill="none" stroke="#7677f5" stroke-width="1.5"/></svg><p class="t" style="--x:224.23;--y:398.54;--f:15;color:#000000;--ls:1.42">결과반환</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M88.74 466.32C88.74 463.04 91.4 460.38 94.68 460.38L411.48 460.38C414.76 460.38 417.42 463.04 417.42 466.32L417.42 490.08C417.42 493.36 414.76 496.02 411.48 496.02L94.68 496.02C91.4 496.02 88.74 493.36 88.74 490.08L88.74 466.32" fill="none" stroke="#7677f5" stroke-width="1.5"/></svg><p class="t" style="--x:206.83;--y:468.65;--f:15;color:#000000;--ls:0.47">LLM 응답 생성</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M435.18 199.86C441.24 199.86 446.16 204.02 446.16 209.16L446.16 338.64C446.16 343.78 451.08 347.94 457.14 347.94C451.08 347.94 446.16 352.1 446.16 357.24L446.16 486.72C446.16 491.86 441.24 496.02 435.18 496.02" fill="none" stroke="#7677f5" stroke-width="1.5"/><path d="M261.24 245.52L252.96 259.8L244.68 245.52L261.24 245.52" fill="#000000" fill-rule="evenodd"/><path d="M261.24 365.76L252.96 380.04L244.68 365.76L261.24 365.76" fill="#000000" fill-rule="evenodd"/><path d="M261.24 435.96L252.96 450.24L244.68 435.96L261.24 435.96" fill="#000000" fill-rule="evenodd"/><path d="M86.1 281C86.1 274.89 91.05 269.94 97.16 269.94L141.4 269.94C147.51 269.94 152.46 274.89 152.46 281L152.46 344.68C152.46 350.79 147.51 355.74 141.4 355.74L97.16 355.74C91.05 355.74 86.1 350.79 86.1 344.68L86.1 281" fill="none" stroke="#7677f5" stroke-width="1.5"/></svg><p class="t" style="--x:105.58;--y:303.29;--f:15;color:#000000;--ls:-0.52">LLM</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M304.86 284.24C304.86 276.34 311.26 269.94 319.16 269.94L403.12 269.94C411.02 269.94 417.42 276.34 417.42 284.24L417.42 341.44C417.42 349.34 411.02 355.74 403.12 355.74L319.16 355.74C311.26 355.74 304.86 349.34 304.86 341.44L304.86 284.24" fill="none" stroke="#7677f5" stroke-width="1.5"/></svg><p class="t" style="--x:337.2;--y:283.49;--f:15;color:#000000;--ls:0.63">MCP가</p><p class="t" style="--x:317.4;--y:303.29;--f:15;color:#000000;--ls:0.38">Weather API </p><p class="t" style="--x:347.04;--y:323.06;--f:15.02;color:#000000;--ls:1.07">호출</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M172.38 284.24C172.38 276.34 178.78 269.94 186.68 269.94L270.64 269.94C278.54 269.94 284.94 276.34 284.94 284.24L284.94 341.44C284.94 349.34 278.54 355.74 270.64 355.74L186.68 355.74C178.78 355.74 172.38 349.34 172.38 341.44L172.38 284.24" fill="none" stroke="#7677f5" stroke-width="1.5"/></svg><p class="t" style="--x:205.01;--y:283.49;--f:15;color:#000000;--ls:1.38">날씨용</p><p class="t" style="--x:181.73;--y:303.29;--f:15;color:#000000;--ls:0.68">MCP(Server) </p><p class="t" style="--x:212.21;--y:323.06;--f:15.02;color:#000000;--ls:1.4">요청</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M152.34 312.15L167.38 312.15L167.38 313.65L152.34 313.65ZM166.38 309.9L172.38 312.9L166.38 315.9L166.38 309.9" fill="#8678ff"/><path d="M284.94 312.15L299.98 312.15L299.98 313.65L284.94 313.65ZM298.98 309.9L304.98 312.9L298.98 315.9L298.98 309.9" fill="#8678ff"/></svg><p class="t" style="--x:476.38;--y:327.98;--f:15;color:#000000;--ls:1.01">- AI시스템은 다양한 외부 도구에 <span style="color:#604fff">일관된 방식</span>으로 접근</p><p class="t" style="--x:476.38;--y:353.75;--f:15.02;color:#000000;--ls:1.02">- 새로운 기능 추가와 시스템 확장을 <span style="color:#604fff">단순화</span>시켜 줌</p><p class="t" style="--x:108.58;--y:104.71;--f:18;color:#000000;font-weight:600;--ls:1.14">AI 시스템이 요청을 보내면, 해당 요청을 처리할 수 있는 MCP(Server) 에 접근하고,</p><p class="t" style="--x:108.58;--y:128.47;--f:18;color:#000000;font-weight:600;--ls:1.11">그 MCP가 연결된 외부 시스템(API, DB, 도구 등) 에서 데이터를 조회하거나 명령을 수행</p><img class="i" src="../Img/img_1141.png" style="--x:94.8;--y:110.76;--w:9.96;--h:11.28" alt=""><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session09_01.html"><small>← 이전</small>Session09 · MCP 개념과 필요성</a><a class="next" href="session09_03.html"><small>다음 →</small>Session09 · A2A 최신 이론과 특징</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>

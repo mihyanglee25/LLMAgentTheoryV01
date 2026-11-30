@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>생성형 AI, LLM 기본 이해 | 생성형 AI 기초 마스터 · LLM 이론 강의</title>
+    <link rel="preload" href="../Font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <button class="toc-btn" type="button" aria-label="목차 열기/닫기" aria-expanded="true">목차</button>
+        <a class="brand" href="../index.html">생성형 AI 기초 마스터 · LLM 이론 강의</a>
+        <span class="chapter-label">Session01 · 생성형 AI와 LLM 이해하기</span>
+    </header>
+    <aside class="sidebar">
+<nav class="menu-content" aria-label="강의 목차">
+<a class="overview" href="../index.html">전체 개요</a>
+<div class="nav-group open">
+<button class="nav-main active" type="button" aria-expanded="true"><span><span class="num">01</span>생성형 AI와 LLM 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session01_00.html">세션 개요 · 학습 목표</a>
+<a class="active" aria-current="page" href="session01_01.html">01-01 생성형 AI, LLM 기본 이해</a>
+<a href="session01_02.html">01-02 LLM의 배경기술과 발전과정</a>
+<a href="session01_03.html">01-03 LLM의 한계</a>
+<a href="session01_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">02</span>LLM 최신 기술 동향</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session02_00.html">세션 개요 · 학습 목표</a>
+<a href="session02_01.html">02-01 LLM 기술 발전의 최근 흐름과 동향</a>
+<a href="session02_02.html">02-02 글로벌 AI 경쟁 구도와 시장 변화</a>
+<a href="session02_03.html">02-03 LLM의 미래 방향과 기술 과제</a>
+<a href="session02_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">03</span>LLM 핵심 용어와 개념</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session03_00.html">세션 개요 · 학습 목표</a>
+<a href="session03_01.html">03-01 토큰(Token)과 토큰화</a>
+<a href="session03_02.html">03-02 임베딩(Embedding)과 의미 공간</a>
+<a href="session03_03.html">03-03 컨텍스트 윈도우(Context Window)</a>
+<a href="session03_04.html">03-04 LLM 출력 제어 파라미터</a>
+<a href="session03_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">04</span>프롬프트 엔지니어링 이론</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session04_00.html">세션 개요 · 학습 목표</a>
+<a href="session04_01.html">04-01 프롬프트 엔지니어링</a>
+<a href="session04_02.html">04-02 효과적인 프롬프트 설계: Few-Shot 및 CoT 등</a>
+<a href="session04_03.html">04-03 프롬프트 엔지니어링 고급 기법 (I): 예시 및 사고 기반 기법</a>
+<a href="session04_04.html">04-04 프롬프트 엔지니어링 고급 기술 (II): 최적화 및 전문 기법</a>
+<a href="session04_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">05</span>LLM의 한계를 보완하는 RAG</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session05_00.html">세션 개요 · 학습 목표</a>
+<a href="session05_01.html">05-01 LLM의 한계와 극복 방안: RAG의 등장 배경</a>
+<a href="session05_02.html">05-02 RAG 구현 핵심 개념</a>
+<a href="session05_03.html">05-03 RAG 시스템 구현 단계별 워크플로우</a>
+<a href="session05_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">06</span>RAG 성능 이해와 개선</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session06_00.html">세션 개요 · 학습 목표</a>
+<a href="session06_01.html">06-01 RAG의 정확도 평가</a>
+<a href="session06_02.html">06-02 RAG 성능 향상 방법</a>
+<a href="session06_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">07</span>파인튜닝(Fine-tuning)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session07_00.html">세션 개요 · 학습 목표</a>
+<a href="session07_01.html">07-01 파인튜닝(Fine-tuning)의 기본 개념</a>
+<a href="session07_02.html">07-02 경량 튜닝 소개 - PEFT</a>
+<a href="session07_03.html">07-03 경량 튜닝 소개 - LoRA</a>
+<a href="session07_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">08</span>LLM 에이전트(Agent)</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session08_00.html">세션 개요 · 학습 목표</a>
+<a href="session08_01.html">08-01 Agent란?</a>
+<a href="session08_02.html">08-02 Agent의 유형</a>
+<a href="session08_03.html">08-03 Agent 활용 사례</a>
+<a href="session08_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+<div class="nav-group">
+<button class="nav-main" type="button" aria-expanded="false"><span><span class="num">09</span>MCP와 A2A 이론 이해하기</span><span class="arrow" aria-hidden="true">›</span></button>
+<div class="submenu">
+<a href="session09_00.html">세션 개요 · 학습 목표</a>
+<a href="session09_01.html">09-01 MCP 개념과 필요성</a>
+<a href="session09_02.html">09-02 MCP의 작동 원리</a>
+<a href="session09_03.html">09-03 A2A 최신 이론과 특징</a>
+<a href="session09_04.html">09-04 MCP와 A2A 비교</a>
+<a href="session09_99.html">퀴즈 · 학습 정리</a>
+</div></div>
+</nav>
+    </aside>
+    <main class="content">
+        <article class="article">
+<div class="eyebrow">SESSION 01 · SECTION 01</div>
+<h1>생성형 AI, LLM 기본 이해</h1>
+<p class="lead">Session01_생성형 AI와 LLM 이해하기 · 원본 교안 Slide 4–7</p>
+<section class="slide-block" id="slide-4"><div class="slide-no">SLIDE 004</div><div class="slide" style="background-image:url(../Img/img_31.jpg)"><p class="t" style="--x:253.08;--y:232.02;--f:60;color:#001029;font-weight:800;--ls:1.79">생성형 AI, LLM의</p><p class="t" style="--x:355.68;--y:304;--f:60.02;color:#001029;font-weight:800;--ls:5.58">기본 이해</p><p class="t" style="--x:421.2;--y:50.75;--f:96.02;color:#ffffff;font-weight:600;--ls:-3.11">01</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-5"><div class="slide-no">SLIDE 005</div><div class="slide" style="background-image:url(../Img/img_47.png)"><img class="i" src="../Img/img_48.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><img class="i" src="../Img/img_60.png" style="--x:778.8;--y:19.44;--w:163.8;--h:13.2" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:1.23">생성형 AI란?</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">1</p><img class="i" src="../Img/img_54.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:0.21">생성형 AI의 정의</p><img class="i" src="../Img/img_56.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:92.95;--y:149.42;--f:24;color:#000000;font-weight:600;--ls:0.48">주요 기술 및 예시</p><img class="i" src="../Img/img_56.png" style="--x:64.92;--y:151.32;--w:23.76;--h:24.24" alt=""><p class="t" style="--x:108.58;--y:105.88;--f:18;color:#000000;font-weight:600;--ls:1.26">텍스트, 이미지, 음악 등 다양한 형태의 데이터를 생성할 수 있는 인공지능</p><img class="i" src="../Img/img_58.png" style="--x:94.8;--y:111.96;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:118.51;--y:456.17;--f:18;color:#000000;font-weight:600;--ls:1.18">생성형 AI: 는 다양한 데이터를 생성하는 AI 모델 계열</p><p class="t" style="--x:118.51;--y:479.93;--f:18;color:#000000;font-weight:600;--ls:1.64">대규모 언어모델·비전 모델·멀티모달 모델: 생성 대상과 처리 방식에 따라 구분되는</p><p class="t" style="--x:455.76;--y:503.69;--f:18;color:#000000;font-weight:600;--ls:1.24">생성형 AI의 하위 모델 유형</p><img class="i" src="../Img/img_58.png" style="--x:104.76;--y:462.12;--w:9.96;--h:11.28" alt=""><img class="i" src="../Img/img_58.png" style="--x:105.24;--y:484.08;--w:9.96;--h:11.28" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M40.2 410.88L306.96 410.88L306.96 437.64L40.2 437.64Z" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:81.53;--y:414.67;--f:15;color:#ffffff;--ls:0.79">주요모델: Claude, GPT계열</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M94.44 268.44C94.44 224.7 129.9 189.24 173.64 189.24C217.38 189.24 252.84 224.7 252.84 268.44C252.84 312.18 217.38 347.64 173.64 347.64C129.9 347.64 94.44 312.18 94.44 268.44" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:108.14;--y:245.13;--f:18;color:#ffffff;font-weight:600;--ls:1.49">대규모 언어 모델</p><p class="t" style="--x:148.46;--y:268.89;--f:18;color:#ffffff;font-weight:600;--ls:0.33">(LLM)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M40.2 359.52L306.96 359.52L306.96 406.32L40.2 406.32Z" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:137.69;--y:363.29;--f:15;color:#ffffff;--ls:1.2">텍스트 생성</p><p class="t" style="--x:125.81;--y:383.06;--f:15.02;color:#ffffff;--ls:0.26">(Text → Text)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M346.56 410.64L613.44 410.64L613.44 437.88L346.56 437.88Z" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:354.1;--y:414.43;--f:15;color:#ffffff;--ls:0.43">주요모델: StyleGAN, Stable Diffusion</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M400.8 268.44C400.8 224.7 436.26 189.24 480 189.24C523.74 189.24 559.2 224.7 559.2 268.44C559.2 312.18 523.74 347.64 480 347.64C436.26 347.64 400.8 312.18 400.8 268.44" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:414.82;--y:245.13;--f:18;color:#ffffff;font-weight:600;--ls:1.43">컴퓨터 비전 모델</p><p class="t" style="--x:413.74;--y:268.89;--f:18;color:#ffffff;font-weight:600;--ls:0.82">(Vision model)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M346.56 359.52L613.44 359.52L613.44 406.32L346.56 406.32Z" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:441.7;--y:363.29;--f:15;color:#ffffff;--ls:1.32">이미지 생성</p><p class="t" style="--x:360.82;--y:383.06;--f:15.02;color:#ffffff;--ls:0.63">(Text → Image / Image → Image)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M701.76 268.44C701.76 224.7 737.22 189.24 780.96 189.24C824.7 189.24 860.16 224.7 860.16 268.44C860.16 312.18 824.7 347.64 780.96 347.64C737.22 347.64 701.76 312.18 701.76 268.44" fill="#3f7efb" fill-rule="evenodd"/></svg><p class="t" style="--x:746.64;--y:245.13;--f:18;color:#ffffff;font-weight:600;--ls:1.61">멀티모달</p><p class="t" style="--x:722.64;--y:268.89;--f:18;color:#ffffff;font-weight:600;--ls:0.89">(Multimodal)</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M653.04 410.64L919.8 410.64L919.8 437.88L653.04 437.88Z" fill="#3f7efb" fill-rule="evenodd"/></svg><p class="t" style="--x:697.37;--y:414.43;--f:15;color:#ffffff;--ls:0.51">주요모델: Gemini, GPT-4V</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M653.04 359.52L919.8 359.52L919.8 406.32L653.04 406.32Z" fill="#3f7efb" fill-rule="evenodd"/></svg><p class="t" style="--x:696.29;--y:363.29;--f:15;color:#ffffff;--ls:0.87">이미지, 텍스트, 음악 등 생성</p><p class="t" style="--x:702.41;--y:383.06;--f:15.02;color:#ffffff;--ls:0.41">멀티모달(Text ↔ Image)</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-6"><div class="slide-no">SLIDE 006</div><div class="slide" style="background-image:url(../Img/img_47.png)"><img class="i" src="../Img/img_48.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><img class="i" src="../Img/img_50.png" style="--x:778.8;--y:19.44;--w:163.8;--h:13.2" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:0.48">LLM이란?</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_54.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.54">LLM의 정의</p><img class="i" src="../Img/img_56.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><p class="t" style="--x:108.58;--y:157.2;--f:18;color:#000000;font-weight:600;--ls:1.36">최소 수십억 단어의 의미와 문맥을 통계적으로 학습해 자연스러운 문장 생성</p><img class="i" src="../Img/img_58.png" style="--x:94.8;--y:163.2;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:195.64;--f:18;color:#000000;font-weight:600;--ls:1.11">질문 응답, 요약, 번역, 글쓰기 등 다양한 언어 작업 수행</p><img class="i" src="../Img/img_58.png" style="--x:94.8;--y:201.72;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:234.09;--f:18;color:#000000;font-weight:600;--ls:1.38">수많은 파라미터로 구성된 고급 모델</p><img class="i" src="../Img/img_58.png" style="--x:94.8;--y:240.12;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:272.54;--f:18;color:#000000;font-weight:600;--ls:0.77">대표적인 LLM</p><img class="i" src="../Img/img_58.png" style="--x:94.8;--y:278.52;--w:9.96;--h:11.28" alt=""><p class="t" style="--x:108.58;--y:118.75;--f:18;color:#000000;font-weight:600;--ls:1.26">방대한 텍스트 데이터를 학습한 초거대 언어 모델(Large Language Model)</p><img class="i" src="../Img/img_58.png" style="--x:94.8;--y:124.8;--w:9.96;--h:11.28" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M108.42 341.6C108.42 333.3 115.14 326.58 123.44 326.58L236.08 326.58C244.38 326.58 251.1 333.3 251.1 341.6L251.1 401.68C251.1 409.98 244.38 416.7 236.08 416.7L123.44 416.7C115.14 416.7 108.42 409.98 108.42 401.68L108.42 341.6" fill="none" stroke="#7677f5" stroke-width="3"/></svg><img class="i" src="../Img/img_69.png" style="--x:164.64;--y:346.56;--w:30.12;--h:29.76" alt=""><p class="t" style="--x:144.89;--y:383.27;--f:15.96;color:#000000;--ls:0.72">ChatGPT</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M258.54 341.6C258.54 333.3 265.26 326.58 273.56 326.58L386.2 326.58C394.5 326.58 401.22 333.3 401.22 341.6L401.22 401.68C401.22 409.98 394.5 416.7 386.2 416.7L273.56 416.7C265.26 416.7 258.54 409.98 258.54 401.68L258.54 341.6" fill="none" stroke="#7677f5" stroke-width="3"/></svg><img class="i" src="../Img/img_71.png" style="--x:314.28;--y:345.84;--w:31.2;--h:31.2" alt=""><p class="t" style="--x:301.87;--y:383.27;--f:15.96;color:#000000;--ls:0.95">Claude</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M408.66 341.6C408.66 333.3 415.38 326.58 423.68 326.58L536.44 326.58C544.74 326.58 551.46 333.3 551.46 341.6L551.46 401.68C551.46 409.98 544.74 416.7 536.44 416.7L423.68 416.7C415.38 416.7 408.66 409.98 408.66 401.68L408.66 341.6" fill="none" stroke="#7677f5" stroke-width="3"/></svg><img class="i" src="../Img/img_73.png" style="--x:464.16;--y:345.6;--w:31.68;--h:31.68" alt=""><p class="t" style="--x:453.72;--y:383.27;--f:15.96;color:#000000;--ls:0.55">Gemini</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M558.9 341.6C558.9 333.3 565.62 326.58 573.92 326.58L686.56 326.58C694.86 326.58 701.58 333.3 701.58 341.6L701.58 401.68C701.58 409.98 694.86 416.7 686.56 416.7L573.92 416.7C565.62 416.7 558.9 409.98 558.9 401.68L558.9 341.6" fill="none" stroke="#7677f5" stroke-width="3"/><path d="M606.36 346.3C606.36 342.14 609.74 338.76 613.9 338.76L646.46 338.76C650.62 338.76 654 342.14 654 346.3L654 376.46C654 380.62 650.62 384 646.46 384L613.9 384C609.74 384 606.36 380.62 606.36 376.46L606.36 346.3" fill="#4735ab" fill-rule="evenodd"/></svg><img class="i" src="../Img/img_75.png" style="--x:609.84;--y:341.76;--w:40.56;--h:40.8" alt=""><p class="t" style="--x:608.21;--y:383.27;--f:15.96;color:#000000;--ls:0.56">Qwen</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M709.02 341.6C709.02 333.3 715.74 326.58 724.04 326.58L836.68 326.58C844.98 326.58 851.7 333.3 851.7 341.6L851.7 401.68C851.7 409.98 844.98 416.7 836.68 416.7L724.04 416.7C715.74 416.7 709.02 409.98 709.02 401.68L709.02 341.6" fill="none" stroke="#7677f5" stroke-width="3"/></svg><img class="i" src="../Img/img_76.png" style="--x:763.2;--y:344.28;--w:34.2;--h:34.32" alt=""><p class="t" style="--x:755.5;--y:383.27;--f:15.96;color:#000000;--ls:0.08">LLaMA</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<section class="slide-block" id="slide-7"><div class="slide-no">SLIDE 007</div><div class="slide" style="background-image:url(../Img/img_47.png)"><img class="i" src="../Img/img_48.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><img class="i" src="../Img/img_50.png" style="--x:778.8;--y:19.44;--w:163.8;--h:13.2" alt=""><p class="t" style="--x:60.58;--y:12.09;--f:21.96;color:#000000;font-weight:800;--ls:0.48">LLM이란?</p><p class="t" style="--x:18.38;--y:12.09;--f:21.96;color:#000000;font-weight:800">2</p><img class="i" src="../Img/img_54.png" style="--x:34.8;--y:17.52;--w:18.84;--h:17.64" alt=""><p class="t" style="--x:90.79;--y:62.23;--f:24;color:#000000;font-weight:600;--ls:-0.59">LLM의 특징</p><img class="i" src="../Img/img_56.png" style="--x:62.76;--y:64.2;--w:23.76;--h:24.12" alt=""><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M53.4 143.04L377.88 143.04L377.88 420L53.4 420Z" fill="#ffffff" fill-rule="evenodd" stroke="#1f2533" stroke-width="1"/><path d="M73.08 253.56L151.2 253.56L151.2 269.64L73.08 269.64Z" fill="#ffffff" fill-rule="evenodd"/></svg><p class="t" style="--x:85.56;--y:243.41;--f:14.06;color:#000000;--ls:0.2">Massive </p><p class="t" style="--x:85.8;--y:261.93;--f:14.04;color:#000000;--ls:0.51">Dataset</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M180.72 253.56L258.84 253.56L258.84 269.64L180.72 269.64Z" fill="#ffffff" fill-rule="evenodd"/></svg><p class="t" style="--x:202.03;--y:243.41;--f:14.06;color:#000000;--ls:0.57">Deep </p><p class="t" style="--x:190.63;--y:261.93;--f:14.04;color:#000000;--ls:0.49">Learning</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M266.28 253.56L366.24 253.56L366.24 269.64L266.28 269.64Z" fill="#ffffff" fill-rule="evenodd"/></svg><p class="t" style="--x:275.3;--y:243.41;--f:14.06;color:#000000;--ls:0.38">Transformer </p><p class="t" style="--x:274.34;--y:261.93;--f:14.04;color:#000000;--ls:0.52">Architecture</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M110.88 369L230.88 369L230.88 380.88L110.88 380.88Z" fill="#ffffff" fill-rule="evenodd"/></svg><p class="t" style="--x:118.32;--y:356.79;--f:14.06;color:#000000;--ls:0.4">Self-supervised</p><p class="t" style="--x:141.72;--y:375.31;--f:14.04;color:#000000;--ls:0.49">Learning</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M229.92 357.48L324.6 357.48L324.6 373.56L229.92 373.56Z" fill="#ffffff" fill-rule="evenodd"/></svg><p class="t" style="--x:239.38;--y:356.64;--f:14.04;color:#000000;--ls:0.37">Fine-tuning</p><img class="i" src="../Img/img_80.png" style="--x:76.68;--y:177.6;--w:67.8;--h:67.68" alt=""><img class="i" src="../Img/img_82.png" style="--x:189.96;--y:178.8;--w:53.16;--h:65.28" alt=""><img class="i" src="../Img/img_84.png" style="--x:288.6;--y:188.04;--w:51;--h:51" alt=""><img class="i" src="../Img/img_86.png" style="--x:140.04;--y:293.04;--w:61.56;--h:61.56" alt=""><img class="i" src="../Img/img_88.png" style="--x:246.48;--y:298.56;--w:56.04;--h:55.92" alt=""><p class="t" style="--x:592.82;--y:145.58;--f:15.96;color:#000000;font-weight:600;--ls:0.91">Transformer 기반의 심층 신경망 구조를</p><p class="t" style="--x:592.82;--y:166.7;--f:15.96;color:#000000;font-weight:600;--ls:1.29">사용하며, 대량의 텍스트 데이터를 학습해</p><p class="t" style="--x:592.82;--y:187.8;--f:15.98;color:#000000;font-weight:600;--ls:1.21">언어를 이해하고 생성할 수 있는 모델.</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M408.12 146.56C408.12 138.05 415.01 131.16 423.52 131.16L561.32 131.16C569.83 131.16 576.72 138.05 576.72 146.56L576.72 208.16C576.72 216.67 569.83 223.56 561.32 223.56L423.52 223.56C415.01 223.56 408.12 216.67 408.12 208.16L408.12 146.56" fill="#7677f5" fill-rule="evenodd"/></svg><p class="t" style="--x:426.02;--y:164.62;--f:20.06;color:#ffffff;font-weight:600;--ls:1.04">대량데이터 학습</p><p class="t" style="--x:592.82;--y:260.56;--f:15.96;color:#000000;font-weight:600;--ls:1.05">문장 구조, 의미, 문맥을 이해하고</p><p class="t" style="--x:592.82;--y:281.66;--f:15.98;color:#000000;font-weight:600;--ls:1.29">자연스러운 텍스트를 생성하는 데 뛰어남</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M408.12 250.72C408.12 242.21 415.01 235.32 423.52 235.32L561.32 235.32C569.83 235.32 576.72 242.21 576.72 250.72L576.72 312.32C576.72 320.83 569.83 327.72 561.32 327.72L423.52 327.72C415.01 327.72 408.12 320.83 408.12 312.32L408.12 250.72" fill="#7969ee" fill-rule="evenodd"/></svg><p class="t" style="--x:444.26;--y:255.58;--f:20.04;color:#ffffff;font-weight:600;--ls:2.23">언어처리및</p><p class="t" style="--x:455.3;--y:281.96;--f:20.06;color:#ffffff;font-weight:600;--ls:1.58">생성능력</p><p class="t" style="--x:592.82;--y:364.7;--f:15.96;color:#000000;font-weight:600;--ls:1.43">특정 작업이나 도메인에 맞게</p><p class="t" style="--x:592.82;--y:385.82;--f:15.96;color:#000000;font-weight:600;--ls:1.18">추가 학습(파인튜닝)을 할 수 있음</p><svg class="v" viewBox="0 0 960 540" aria-hidden="true"><path d="M408.12 354.76C408.12 346.25 415.01 339.36 423.52 339.36L561.32 339.36C569.83 339.36 576.72 346.25 576.72 354.76L576.72 416.36C576.72 424.87 569.83 431.76 561.32 431.76L423.52 431.76C415.01 431.76 408.12 424.87 408.12 416.36L408.12 354.76" fill="#3f7efb" fill-rule="evenodd"/></svg><p class="t" style="--x:466.22;--y:359.71;--f:20.04;color:#ffffff;font-weight:600;--ls:0.66">목적별</p><p class="t" style="--x:455.42;--y:386.11;--f:20.04;color:#ffffff;font-weight:600;--ls:1.58">맞춤학습</p><p class="t" style="--x:194.28;--y:427.8;--f:9.96;color:#000000;--ls:0.44">출처: https://www.alibabacloud.com/</p><img class="i wm" src="../Img/img_1215.png" style="--x:1.23;--y:201.09;--w:936.24;--h:99.94;transform:rotate(330.64deg);opacity:0.03" alt=""><img class="i wm" src="../Img/img_1221.png" style="--x:208.49;--y:115.32;--w:421.31;--h:92.95;transform:rotate(330.64deg);opacity:0.03" alt=""></div></section>
+<nav class="pager" aria-label="이전/다음"><a class="prev" href="session01_00.html"><small>← 이전</small>Session01 · 세션 개요 · 학습 목표</a><a class="next" href="session01_02.html"><small>다음 →</small>Session01 · LLM의 배경기술과 발전과정</a></nav>
+        </article>
+    </main>
+    <script src="../JavaScript/app.js"></script>
+</body>
+</html>
